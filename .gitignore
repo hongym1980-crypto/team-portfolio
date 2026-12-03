@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.tmp
+.pytest_cache/
+logs/
+포트폴리오 기록/
+.claude/settings.local.json
+.claude/
+웹대시보드_원본/

@@ -1,0 +1,14 @@
+{
+ "team_name": "팀 포트폴리오",
+ "min_votes": 1,
+ "min_weight": 0.5,
+ "max_weight": null,
+ "carry_over_missing": true,
+ "execution": "prev_close",
+ "max_holdings": 10,
+ "region_targets": {
+  "해외": 70,
+  "국내": 30
+ },
+ "round_step": 0.5
+}

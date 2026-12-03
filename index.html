@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>팀 포트폴리오</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23043B72'/%3E%3Cpath d='M3 11l3-3 2 2 5-5' stroke='%23F58220' stroke-width='1.8' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/team.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <h1 id="t-name">팀 포트폴리오</h1>
+        <p class="muted small" id="t-updated">불러오는 중…</p>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn ghost" href="dashboard.html">모델 포트폴리오(벤치마크) →</a>
+      <button class="btn ghost" id="btn-rebuild" hidden>제안 다시 통합</button>
+      <a class="btn primary" id="btn-propose" href="#how">종목 제안하기</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="banner" id="t-error" hidden></div>
+  <section class="alerts" id="t-warnings" aria-label="확인 필요"></section>
+
+  <nav class="page-tabs seg" id="page-tabs" role="tablist" aria-label="화면">
+    <button data-page="team" class="on" role="tab">팀 포트폴리오</button>
+    <button data-page="personal" role="tab">개인 포트폴리오</button>
+  </nav>
+
+  <div id="page-team">
+  <section class="mix-grid">
+    <div class="card" id="mix-card">
+      <div class="card-head">
+        <h2>이번 주 팀 포트폴리오 <span class="muted small" id="mix-sub"></span></h2>
+        <span class="mix-total" id="mix-total"></span>
+      </div>
+      <div class="mix-bar" id="mix-bar" role="img" aria-label="팀 포트폴리오 지역 구성"></div>
+      <div class="mix-legend" id="mix-legend"></div>
+      <div class="mix-list" id="mix-list"></div>
+    </div>
+    <aside class="card cut-card">
+      <div class="card-head"><h2>탈락 종목 <span class="muted small" id="cut-sub"></span></h2></div>
+      <div id="cut-list"></div>
+    </aside>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>산업·지역 구성 <span class="muted small">팀 vs 모델</span></h2>
+    </div>
+    <div class="mix-cols">
+      <div>
+        <h3 class="sub-h">지역</h3>
+        <div id="region-box"></div>
+      </div>
+      <div>
+        <h3 class="sub-h">산업</h3>
+        <div id="sector-box"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="kpis" id="t-kpis" aria-label="요약"></section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>누적 수익률 비교 <span class="muted small" id="perf-sub">원화 기준 · 팀 출범일 = 0%</span></h2>
+      <div class="filters">
+        <div class="seg" id="t-period" role="group" aria-label="기간">
+          <button data-p="all" class="on">팀 출범 후</button>
+          <button data-p="7">1주</button>
+          <button data-p="30">1개월</button>
+          <button data-p="90">3개월</button>
+        </div>
+      </div>
+    </div>
+    <div class="chart" id="t-chart"></div>
+    <div class="legend" id="t-legend"></div>
+  </section>
+
+  <section class="grid2">
+    <div class="card">
+      <div class="card-head">
+        <h2>회의 결정 <span class="muted small" id="m-sub"></span></h2>
+        <select id="m-pick" aria-label="회의 선택"></select>
+      </div>
+      <div id="m-body"></div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <h2>자산군 비중 <span class="muted small">팀 vs 모델</span></h2>
+        <span class="muted small" id="active-share"></span>
+      </div>
+      <div id="t-alloc"></div>
+    </div>
+  </section>
+
+  <section class="card" id="hold-card">
+    <div class="card-head wrap-row">
+      <h2>현재 팀 포트폴리오 <span class="muted small" id="h-count"></span></h2>
+      <div class="filters">
+        <div class="seg" id="h-view" role="group" aria-label="보기">
+          <button data-v="team" class="on">팀 보유</button>
+          <button data-v="all">모델 포함 전체</button>
+        </div>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table class="tbl" id="h-tbl">
+        <thead><tr id="h-head"></tr></thead>
+        <tbody id="h-body"></tbody>
+      </table>
+    </div>
+    <p class="muted small foot">득표: 이 종목을 제안한 사람 수. 제안 평균: 압축 전 단순 평균 비중. 행을 누르면 제안 의견이 열립니다.</p>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><h2>주간 성과 기록 <span class="muted small">회의 → 다음 회의</span></h2></div>
+    <div class="table-wrap"><table class="tbl compact" id="wk"><tbody></tbody></table></div>
+  </section>
+  </div>
+
+  <div id="page-personal" hidden>
+    <section class="card">
+      <div class="card-head wrap-row">
+        <h2>팀원 수익률 비교 <span class="muted small" id="rk-sub"></span></h2>
+        <div class="seg" id="rk-period" role="group" aria-label="비교 기간"></div>
+      </div>
+      <div id="rk-box"></div>
+      <p class="muted small foot" id="rk-note"></p>
+    </section>
+    <section class="card">
+      <div class="card-head wrap-row">
+        <h2>개인 포트폴리오 <span class="muted small" id="p-sub"></span></h2>
+        <div class="seg" id="p-tabs" role="tablist" aria-label="팀원"></div>
+      </div>
+      <div class="p-head" id="p-head"></div>
+      <div class="mix-cols">
+        <div class="table-wrap"><table class="tbl compact" id="p-tbl"><tbody></tbody></table></div>
+        <div>
+          <h3 class="sub-h">지역</h3><div id="p-region"></div>
+          <h3 class="sub-h">산업</h3><div id="p-sector"></div>
+        </div>
+      </div>
+    </section>
+    <section class="card">
+      <div class="card-head"><h2>개인 제안 포트 성과 <span class="muted small">각자 제안대로 운용했다면</span></h2></div>
+      <div class="chart" id="p-chart"></div>
+      <div class="legend" id="p-legend"></div>
+      <div class="table-wrap"><table class="tbl compact" id="lb"><tbody></tbody></table></div>
+    </section>
+  </div>
+
+  <section class="card how" id="how">
+    <h2>주간 회의 진행 방법</h2>
+    <ol>
+      <li><b>회의 준비</b> — 회의일 폴더를 만듭니다: <code>python team_tool.py new-meeting 2026-12-04</code> (현재 팀 포트가 담긴 <code>_template.csv</code>가 생깁니다)</li>
+      <li><b>팀원 제안</b> — 각자 <code>team/meetings/회의일/팀원id.csv</code>에 종목·비중·의견을 적습니다. GitHub에서는 <b>Issues → 주간 종목 제안</b> 양식으로 내면 자동으로 파일이 만들어집니다.</li>
+      <li><b>자동 통합</b> — 팀원마다 100%를 나눠 제안하고, <span id="rule-text">팀 포트는 팀원 포트의 단순 평균</span>입니다. 현금은 팀원이 남긴 비중에서만 생깁니다. 제안을 안 낸 팀원은 직전 제안이 그대로 반영됩니다. 그다음 <b>해외 70 · 국내 30, 10종목</b>으로 압축합니다: 지역별 자리를 나누고, 같은 지역 안에서 비중이 큰 산업에 자리를 더 주며, 탈락 종목 비중은 같은 산업의 남은 종목(없으면 같은 지역 전체)으로 넘깁니다.</li>
+      <li><b>회의 결정</b> — 회의에서 비중을 바꾸기로 했다면 <code>meeting.json</code>의 <code>overrides</code>에 적습니다 (예: <code>{"NVDA": 5, "TSLA": 0}</code>, 0은 편출).</li>
+      <li><b>가상 체결 (매주 금요일)</b> — 회의에서 정한 편입·편출은 <b>회의 전일 종가</b>(금요일 회의면 국내·미국 모두 목요일 종가)로 체결합니다. 회의 후 <code>python update_prices.py</code>로 시세를 받으면 수익률이 다시 계산되고, 다음 회의까지 가격대로 비중이 움직입니다. 모델 포트폴리오·코스피·S&amp;P 500(원화)와 비교합니다.</li>
+    </ol>
+    <p class="muted small">시세: Yahoo Finance 일별 종가(지연 가능). 가상 수익률이며 실제 매매·수수료·세금은 반영하지 않습니다. 투자 판단의 책임은 각자에게 있습니다.</p>
+  </section>
+</main>
+
+<div class="drawer" id="t-drawer" hidden>
+  <div class="drawer-bg" data-close></div>
+  <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="td-title">
+    <div class="drawer-head">
+      <div><p class="muted small" id="td-sub"></p><h2 id="td-title"></h2></div>
+      <button class="btn ghost icon" data-close aria-label="닫기">✕</button>
+    </div>
+    <div class="d-stats" id="td-stats"></div>
+    <div class="chart" id="td-chart"></div>
+    <div id="td-ops"></div>
+  </aside>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="assets/charts.js"></script>
+<script src="assets/team.js"></script>
+</body>
+</html>

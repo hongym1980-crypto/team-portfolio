@@ -1,0 +1,6 @@
+symbol,name,asset_class,currency,weight,opinion
+005935.KS,삼성전자우,국내주식,KRW,30,"가격이 싸고, 2027 주주환원 기대"
+NVDA,NVIDIA,해외주식,USD,20,"최근 리스크 과함, 단기 반등 가능성"
+TSLA,Tesla,해외주식,USD,20,스페이스 합병 관련 단기 가격 반등 가능성
+CIBR,사이버보안 (CIBR),ETF,USD,20,AI 발전 속도에 따른 보안 이슈 지속
+# 현금 10%: 비중 합 90% → 나머지 10%는 자동으로 현금. 현금은 항상 10~30% 보유 예정

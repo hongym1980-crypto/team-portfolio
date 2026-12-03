@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모델 포트폴리오</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23F58220'/%3E%3Cpath d='M3 11l3-3 2 2 5-5' stroke='%23fff' stroke-width='1.8' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <h1>모델 포트폴리오 <span class="muted small">(시장 기준 벤치마크)</span></h1>
+        <p class="muted small" id="updated">시세 업데이트 전</p>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn ghost" href="index.html">← 팀 포트폴리오</a>
+      <button class="btn ghost" id="btn-color" title="상승·하락 색상 전환">색상: 글로벌</button>
+      <button class="btn ghost" id="btn-settings">설정</button>
+      <button class="btn ghost" id="btn-update">시세 업데이트</button>
+      <button class="btn primary" id="btn-add">+ 종목 편입</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="banner" id="offline" hidden>
+    저장과 시세 업데이트를 하려면 폴더의 <b>포트폴리오 실행.bat</b>으로 열어 주세요. 지금은 읽기만 할 수 있습니다.
+  </div>
+
+  <section class="alerts" id="alerts" aria-label="알림"></section>
+
+  <section class="kpis" id="kpis" aria-label="요약"></section>
+
+  <section class="grid2">
+    <div class="card" id="perf-card">
+      <div class="card-head">
+        <h2>편입 후 성과 <span class="muted small">원화 기준 · 벤치마크 비교</span></h2>
+        <div class="seg" id="period" role="group" aria-label="기간">
+          <button data-p="all" class="on">편입 후</button>
+          <button data-p="7">1주</button>
+          <button data-p="30">1개월</button>
+          <button data-p="90">3개월</button>
+        </div>
+      </div>
+      <div class="chart" id="perf-chart"></div>
+      <div class="legend" id="perf-legend"></div>
+    </div>
+    <div class="card" id="alloc-card">
+      <div class="card-head">
+        <h2>자산군 비중 <span class="muted small">현재 vs 목표</span></h2>
+      </div>
+      <div id="alloc"></div>
+    </div>
+  </section>
+
+  <section class="card" id="holdings-card">
+    <div class="card-head wrap-row">
+      <h2>보유 종목 <span class="muted small" id="count"></span></h2>
+      <div class="filters">
+        <div class="seg" id="f-class" role="group" aria-label="자산군"></div>
+        <select id="f-status" aria-label="상태">
+          <option value="보유">보유 중</option>
+          <option value="편출">편출</option>
+          <option value="">전체</option>
+        </select>
+        <input id="f-q" type="search" placeholder="종목·심볼·테마 검색" aria-label="검색">
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table class="tbl" id="tbl">
+        <thead>
+          <tr>
+            <th data-k="name">종목</th>
+            <th data-k="asset_class">자산군</th>
+            <th data-k="entry_date" class="num">편입일</th>
+            <th data-k="entry" class="num">편입가</th>
+            <th data-k="last" class="num">현재가</th>
+            <th data-k="d1" class="num">1일</th>
+            <th data-k="retLocal" class="num">수익률(현지)</th>
+            <th data-k="retKRW" class="num">수익률(원화)</th>
+            <th data-k="pnl" class="num">평가손익</th>
+            <th data-k="target_weight" class="num">목표</th>
+            <th data-k="curWeight" class="num">현재</th>
+            <th data-k="drift" class="num">차이</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <p class="muted small foot">행을 누르면 편입 이후 가격 차트와 선정 이유가 열립니다. 열 제목을 누르면 정렬됩니다.</p>
+  </section>
+
+  <footer class="muted small foot">
+    시세: Yahoo Finance(yfinance) 일별 종가, 지연될 수 있습니다. 편입가를 비워 두면 편입일 종가(장중이면 직전 종가)로 고정됩니다.
+    수량을 비워 두면 기준 투자금 × 목표 비중으로 계산합니다. 투자 판단의 책임은 본인에게 있습니다.
+  </footer>
+</main>
+
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer-bg" data-close></div>
+  <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="d-title">
+    <div class="drawer-head">
+      <div>
+        <p class="muted small" id="d-sub"></p>
+        <h2 id="d-title"></h2>
+      </div>
+      <button class="btn ghost icon" data-close aria-label="닫기">✕</button>
+    </div>
+    <div class="d-stats" id="d-stats"></div>
+    <div class="chart" id="d-chart"></div>
+    <dl class="d-text" id="d-text"></dl>
+    <div class="d-actions">
+      <button class="btn ghost" id="d-edit">편집</button>
+      <button class="btn ghost" id="d-exit">편출(매도)</button>
+      <button class="btn danger" id="d-del">삭제</button>
+    </div>
+  </aside>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="drawer-bg" data-close></div>
+  <form class="modal-panel" id="form" novalidate>
+    <div class="drawer-head">
+      <h2 id="f-title">종목 편입</h2>
+      <button type="button" class="btn ghost icon" data-close aria-label="닫기">✕</button>
+    </div>
+    <div class="form-grid">
+      <label>종목명 *<input id="i-name" required></label>
+      <label>심볼 * <span class="muted small">국내 005930.KS / 코스닥 .KQ / 미국 NVDA</span><input id="i-symbol" required></label>
+      <label>자산군
+        <select id="i-class">
+          <option>현금성 자산</option><option>국내주식</option><option>해외주식</option><option>ETF</option>
+        </select>
+      </label>
+      <label>통화
+        <select id="i-currency"><option>KRW</option><option>USD</option><option>JPY</option><option>EUR</option><option>HKD</option><option>CNY</option></select>
+      </label>
+      <label>테마<input id="i-theme" placeholder="예: 반도체"></label>
+      <label>목표 비중(%) *<input id="i-weight" type="number" step="0.1" min="0" max="100" required></label>
+      <label>편입일 *<input id="i-date" type="date" required></label>
+      <label>편입가 <span class="muted small">비우면 자동</span><input id="i-price" type="number" step="any" min="0"></label>
+      <label>수량 <span class="muted small">비우면 비중 기준</span><input id="i-qty" type="number" step="any" min="0"></label>
+      <label>상태
+        <select id="i-status"><option>보유</option><option>편출</option></select>
+      </label>
+      <label class="exit-only">편출일<input id="i-exit-date" type="date"></label>
+      <label class="exit-only">편출가 <span class="muted small">비우면 자동</span><input id="i-exit-price" type="number" step="any" min="0"></label>
+      <label class="span2">선정 이유<textarea id="i-reason" rows="2"></textarea></label>
+      <label class="span2">향후 전망<textarea id="i-outlook" rows="2"></textarea></label>
+      <label class="span2">리스크<textarea id="i-risk" rows="2"></textarea></label>
+      <label class="span2">메모<textarea id="i-memo" rows="2"></textarea></label>
+    </div>
+    <p class="form-err" id="f-err" role="alert"></p>
+    <div class="d-actions">
+      <button type="button" class="btn ghost" data-close>취소</button>
+      <button type="submit" class="btn primary">저장</button>
+    </div>
+  </form>
+</div>
+
+<div class="modal" id="settings" hidden>
+  <div class="drawer-bg" data-close></div>
+  <form class="modal-panel narrow" id="s-form" novalidate>
+    <div class="drawer-head">
+      <h2>설정</h2>
+      <button type="button" class="btn ghost icon" data-close aria-label="닫기">✕</button>
+    </div>
+    <div class="form-grid one">
+      <label>기준 투자금(원) <span class="muted small">수량이 없는 종목의 평가에 사용</span><input id="s-base" type="number" step="1000000" min="0"></label>
+      <label>손실 알림 기준(%)<input id="s-loss" type="number" step="1"></label>
+      <label>수익 알림 기준(%)<input id="s-gain" type="number" step="1"></label>
+      <label>종목 비중 이탈 알림(%p)<input id="s-drift" type="number" step="0.5" min="0"></label>
+      <label>자산군 비중 이탈 알림(%p)<input id="s-cdrift" type="number" step="0.5" min="0"></label>
+      <label>하루 급등락 알림(%)<input id="s-move" type="number" step="0.5" min="0"></label>
+    </div>
+    <div class="d-actions">
+      <button type="button" class="btn ghost" data-close>취소</button>
+      <button type="submit" class="btn primary">저장</button>
+    </div>
+  </form>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="assets/charts.js"></script>
+<script src="assets/calc.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

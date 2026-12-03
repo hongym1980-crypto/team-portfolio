@@ -1,0 +1,6 @@
+symbol,name,asset_class,currency,weight,opinion
+QQQ,나스닥100 (QQQ),ETF,USD,20,지수 수익률 추종을 위해
+SOXX,미국 반도체 (SOXX),ETF,USD,20,"반도체 저평가, 2027 실적개선"
+AVGO,Broadcom,해외주식,USD,20,구글 TPU 확대에 따른 실적개선
+GOOGL,Alphabet,해외주식,USD,20,"TPU 자체 사용에 따른 수익성 개선. 플랫폼 기업 최선호주"
+NVDA,NVIDIA,해외주식,USD,20,젠슨황 복귀 및 가격 메리트

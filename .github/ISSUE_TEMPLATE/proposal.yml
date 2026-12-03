@@ -1,0 +1,35 @@
+name: 주간 종목 제안
+description: 이번 주 회의에 낼 내 포트폴리오(종목·비중·의견)를 제출합니다. 제출하면 자동으로 팀 포트폴리오에 통합됩니다.
+title: "[제안] 회의일 · 이름"
+labels: ["종목제안"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        한 줄에 한 종목씩 `심볼 | 비중(%) | 종목명 | 의견` 으로 적어 주세요. 종목명과 의견은 비워도 됩니다.
+        - 국내: `005930` 또는 `005930.KS`, **코스닥은 반드시 `.KQ`** (예: `247540.KQ`) / 미국: `NVDA`
+        - 비중 합이 100을 넘으면 100으로 줄이고, 모자라면 나머지는 현금으로 봅니다.
+        - 같은 회의일에 다시 제출하면(또는 이슈를 수정하면) 마지막 제출로 바뀝니다.
+  - type: input
+    id: member
+    attributes:
+      label: 팀원 ID
+      description: team/members.json 의 id (비우면 내 GitHub 계정으로 찾습니다)
+      placeholder: m1
+  - type: input
+    id: date
+    attributes:
+      label: 회의일
+      placeholder: "2026-12-04"
+    validations:
+      required: true
+  - type: textarea
+    id: picks
+    attributes:
+      label: 종목 제안
+      placeholder: |
+        VOO | 20 | 미국 S&P500 | 코어 자산
+        005930 | 10 | 삼성전자 | HBM 회복, 저평가
+        NVDA | 5 | NVIDIA | 조정 시 분할 매수
+    validations:
+      required: true

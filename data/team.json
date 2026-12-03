@@ -1,0 +1,2396 @@
+{
+ "generated_at": "2026-12-04T08:52:27+09:00",
+ "team_name": "팀 포트폴리오",
+ "settings": {
+  "team_name": "팀 포트폴리오",
+  "min_votes": 1,
+  "min_weight": 0.5,
+  "max_weight": null,
+  "carry_over_missing": true,
+  "execution": "prev_close",
+  "max_holdings": 10,
+  "region_targets": {
+   "해외": 70,
+   "국내": 30
+  },
+  "round_step": 0.5
+ },
+ "members": [
+  {
+   "id": "choi",
+   "name": "최성오",
+   "github": "",
+   "color": "#F58220"
+  },
+  {
+   "id": "hong",
+   "name": "홍영민",
+   "github": "",
+   "color": "#7A5AC8"
+  },
+  {
+   "id": "yoo",
+   "name": "유연우",
+   "github": "",
+   "color": "#1E9E8E"
+  },
+  {
+   "id": "chae",
+   "name": "채유정",
+   "github": "",
+   "color": "#D9467A"
+  },
+  {
+   "id": "choijh",
+   "name": "최중혁",
+   "github": "",
+   "color": "#2F6DB5"
+  }
+ ],
+ "start": "2026-11-26",
+ "last_date": "2026-12-03",
+ "model_start": "2026-11-25",
+ "benchmarks": {
+  "kospi": "코스피",
+  "spx": "S&P 500(원화)"
+ },
+ "series": {
+  "team": [
+   [
+    "2026-11-26",
+    100.0
+   ],
+   [
+    "2026-11-27",
+    101.387939
+   ],
+   [
+    "2026-11-30",
+    102.06658
+   ],
+   [
+    "2026-12-01",
+    102.014963
+   ],
+   [
+    "2026-12-02",
+    102.250522
+   ],
+   [
+    "2026-12-03",
+    102.60817
+   ]
+  ],
+  "model": [
+   [
+    "2026-11-25",
+    100.0
+   ],
+   [
+    "2026-11-26",
+    99.877865
+   ],
+   [
+    "2026-11-27",
+    101.265251
+   ],
+   [
+    "2026-11-30",
+    101.949448
+   ],
+   [
+    "2026-12-01",
+    101.899572
+   ],
+   [
+    "2026-12-02",
+    102.141346
+   ],
+   [
+    "2026-12-03",
+    102.497009
+   ]
+  ],
+  "kospi": [
+   [
+    "2026-11-26",
+    100.0
+   ],
+   [
+    "2026-11-27",
+    104.340078
+   ],
+   [
+    "2026-11-30",
+    110.824393
+   ],
+   [
+    "2026-12-01",
+    112.170336
+   ],
+   [
+    "2026-12-02",
+    113.534737
+   ],
+   [
+    "2026-12-03",
+    113.534737
+   ]
+  ],
+  "spx": [
+   [
+    "2026-11-26",
+    100.0
+   ],
+   [
+    "2026-11-27",
+    101.639384
+   ],
+   [
+    "2026-11-30",
+    101.379083
+   ],
+   [
+    "2026-12-01",
+    101.625036
+   ],
+   [
+    "2026-12-02",
+    101.853222
+   ],
+   [
+    "2026-12-03",
+    101.199559
+   ]
+  ],
+  "members": {
+   "choi": [
+    [
+     "2026-12-03",
+     100.0
+    ]
+   ],
+   "hong": [
+    [
+     "2026-12-03",
+     100.0
+    ]
+   ],
+   "yoo": [
+    [
+     "2026-12-03",
+     100.0
+    ]
+   ],
+   "chae": [
+    [
+     "2026-12-03",
+     100.0
+    ]
+   ],
+   "choijh": [
+    [
+     "2026-12-03",
+     100.0
+    ]
+   ]
+  }
+ },
+ "current": {
+  "meeting": "2026-12-04",
+  "cash": 0.0,
+  "source": "proposals",
+  "holdings": [
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet",
+    "currency": "USD",
+    "asset_class": "해외주식",
+    "sector": "인터넷·플랫폼",
+    "region": "해외",
+    "weight": 15.5,
+    "avg_weight": 14.0,
+    "model_weight": 3.0,
+    "votes": 3,
+    "member_weights": {
+     "choi": 20.0,
+     "choijh": 30.0,
+     "yoo": 20.0
+    },
+    "opinions": [
+     {
+      "member": "choi",
+      "text": "TPU 자체 사용에 따른 수익성 개선. 플랫폼 기업 최선호주"
+     },
+     {
+      "member": "choijh",
+      "text": "(Claude 작성) 검색·클라우드·자체 AI 칩(TPU)을 함께 가진 플랫폼 기업. 가장 확신하는 종목이라 최대 비중"
+     },
+     {
+      "member": "yoo",
+      "text": "플랫폼 최선호주 (AI, 클라우드, 데이터센터 복합기업)"
+     }
+    ],
+    "entry_meeting": "2026-11-27",
+    "entry_base": "2026-11-26",
+    "entry_price": 273.1,
+    "last_price": 291.71,
+    "ret_local": 0.06814353716587318,
+    "ret_krw": 0.04837886118757728,
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 15.5
+   },
+   {
+    "symbol": "QQQ",
+    "name": "나스닥100 (QQQ)",
+    "currency": "USD",
+    "asset_class": "ETF",
+    "sector": "지수·빅테크",
+    "region": "해외",
+    "weight": 13.0,
+    "avg_weight": 8.0,
+    "model_weight": 0.0,
+    "votes": 2,
+    "member_weights": {
+     "choi": 20.0,
+     "yoo": 20.0
+    },
+    "opinions": [
+     {
+      "member": "choi",
+      "text": "지수 수익률 추종을 위해"
+     },
+     {
+      "member": "yoo",
+      "text": "지수 수익률 추종"
+     }
+    ],
+    "entry_meeting": "2026-12-04",
+    "entry_base": "2026-12-03",
+    "entry_price": 672.16,
+    "last_price": 672.16,
+    "ret_local": 0.0,
+    "ret_krw": 0.0,
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 13.0
+   },
+   {
+    "symbol": "CIBR",
+    "name": "사이버보안 (CIBR)",
+    "currency": "USD",
+    "asset_class": "ETF",
+    "sector": "사이버보안",
+    "region": "해외",
+    "weight": 13.0,
+    "avg_weight": 8.0,
+    "model_weight": 0.0,
+    "votes": 2,
+    "member_weights": {
+     "chae": 20.0,
+     "hong": 20.0
+    },
+    "opinions": [
+     {
+      "member": "chae",
+      "text": "AI 성장에 따른 지속적 보안 이슈"
+     },
+     {
+      "member": "hong",
+      "text": "AI 발전 속도에 따른 보안 이슈 지속"
+     }
+    ],
+    "entry_meeting": "2026-12-04",
+    "entry_base": "2026-12-03",
+    "entry_price": 110.74,
+    "last_price": 110.74,
+    "ret_local": 0.0,
+    "ret_krw": 0.0,
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 13.0
+   },
+   {
+    "symbol": "NVDA",
+    "name": "NVIDIA",
+    "currency": "USD",
+    "asset_class": "해외주식",
+    "sector": "반도체",
+    "region": "해외",
+    "weight": 12.0,
+    "avg_weight": 8.0,
+    "model_weight": 3.0,
+    "votes": 2,
+    "member_weights": {
+     "choi": 20.0,
+     "hong": 20.0
+    },
+    "opinions": [
+     {
+      "member": "choi",
+      "text": "젠슨황 복귀 및 가격 메리트"
+     },
+     {
+      "member": "hong",
+      "text": "최근 리스크 과함, 단기 반등 가능성"
+     }
+    ],
+    "entry_meeting": "2026-11-27",
+    "entry_base": "2026-11-26",
+    "entry_price": 149.3,
+    "last_price": 150.57,
+    "ret_local": 0.008506363027461328,
+    "ret_krw": -0.010154800752245285,
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 12.0
+   },
+   {
+    "symbol": "005935.KS",
+    "name": "삼성전자우",
+    "currency": "KRW",
+    "asset_class": "국내주식",
+    "sector": "반도체",
+    "region": "국내",
+    "weight": 11.0,
+    "avg_weight": 6.0,
+    "model_weight": 0.0,
+    "votes": 1,
+    "member_weights": {
+     "hong": 30.0
+    },
+    "opinions": [
+     {
+      "member": "hong",
+      "text": "가격이 싸고, 2027 주주환원 기대"
+     }
+    ],
+    "entry_meeting": "2026-12-04",
+    "entry_base": "2026-12-03",
+    "entry_price": 164900.0,
+    "last_price": 164900.0,
+    "ret_local": 0.0,
+    "ret_krw": 0.0,
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 11.0
+   },
+   {
+    "symbol": "396500.KS",
+    "name": "TIGER 반도체TOP10",
+    "currency": "KRW",
+    "asset_class": "ETF",
+    "sector": "반도체",
+    "region": "국내",
+    "weight": 9.5,
+    "avg_weight": 5.0,
+    "model_weight": 0.0,
+    "votes": 1,
+    "member_weights": {
+     "choijh": 25.0
+    },
+    "opinions": [
+     {
+      "member": "choijh",
+      "text": "(Claude 작성) 국내 반도체 대표 10종목에 집중. 메모리 업황 회복의 수혜를 개별 종목 대신 ETF로 나눠 담음"
+     }
+    ],
+    "entry_meeting": "2026-12-04",
+    "entry_base": "2026-12-03",
+    "entry_price": 28700.0,
+    "last_price": 28700.0,
+    "ret_local": 0.0,
+    "ret_krw": 0.0,
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 9.5
+   },
+   {
+    "symbol": "157500.KS",
+    "name": "TIGER 증권",
+    "currency": "KRW",
+    "asset_class": "ETF",
+    "sector": "금융",
+    "region": "국내",
+    "weight": 9.5,
+    "avg_weight": 5.0,
+    "model_weight": 0.0,
+    "votes": 1,
+    "member_weights": {
+     "choijh": 25.0
+    },
+    "opinions": [
+     {
+      "member": "choijh",
+      "text": "(Claude 작성) 증시 거래대금 증가와 밸류업 정책에 따른 증권사 실적·주주환원 기대"
+     }
+    ],
+    "entry_meeting": "2026-12-04",
+    "entry_base": "2026-12-03",
+    "entry_price": 10840.0,
+    "last_price": 10840.0,
+    "ret_local": 0.0,
+    "ret_krw": 0.0,
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 9.5
+   },
+   {
+    "symbol": "SOXX",
+    "name": "미국 반도체 (SOXX)",
+    "currency": "USD",
+    "asset_class": "ETF",
+    "sector": "반도체",
+    "region": "해외",
+    "weight": 6.0,
+    "avg_weight": 4.0,
+    "model_weight": 0.0,
+    "votes": 1,
+    "member_weights": {
+     "choi": 20.0
+    },
+    "opinions": [
+     {
+      "member": "choi",
+      "text": "반도체 저평가, 2027 실적개선"
+     }
+    ],
+    "entry_meeting": "2026-12-04",
+    "entry_base": "2026-12-03",
+    "entry_price": 147.3,
+    "last_price": 147.3,
+    "ret_local": 0.0,
+    "ret_krw": 0.0,
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 6.0
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom",
+    "currency": "USD",
+    "asset_class": "해외주식",
+    "sector": "반도체",
+    "region": "해외",
+    "weight": 6.0,
+    "avg_weight": 4.0,
+    "model_weight": 0.0,
+    "votes": 1,
+    "member_weights": {
+     "choi": 20.0
+    },
+    "opinions": [
+     {
+      "member": "choi",
+      "text": "구글 TPU 확대에 따른 실적개선"
+     }
+    ],
+    "entry_meeting": "2026-12-04",
+    "entry_base": "2026-12-03",
+    "entry_price": 344.08,
+    "last_price": 344.08,
+    "ret_local": 0.0,
+    "ret_krw": 0.0,
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 6.0
+   },
+   {
+    "symbol": "META",
+    "name": "Meta Platforms",
+    "currency": "USD",
+    "asset_class": "해외주식",
+    "sector": "인터넷·플랫폼",
+    "region": "해외",
+    "weight": 4.5,
+    "avg_weight": 4.0,
+    "model_weight": 0.0,
+    "votes": 1,
+    "member_weights": {
+     "chae": 20.0
+    },
+    "opinions": [
+     {
+      "member": "chae",
+      "text": "AI 퓨즈 성장성 기대"
+     }
+    ],
+    "entry_meeting": "2026-12-04",
+    "entry_base": "2026-12-03",
+    "entry_price": 627.51,
+    "last_price": 627.51,
+    "ret_local": 0.0,
+    "ret_krw": 0.0,
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 4.5
+   }
+  ]
+ },
+ "meetings": [
+  {
+   "date": "2026-11-27",
+   "title": "1주차 킥오프",
+   "note": "팀원 제안 전이라 모델 포트폴리오(기준)로 출발합니다. 다음 회의부터 팀원 제안을 통합해 편입·편출합니다.",
+   "overrides": {},
+   "source": "model",
+   "submitted": [],
+   "carried": [],
+   "base": "2026-11-26",
+   "end": "2026-12-03",
+   "turnover": null,
+   "changes": {
+    "added": [
+     {
+      "symbol": "VOO",
+      "weight": 10.0,
+      "name": "미국 S&P500 (VOO)"
+     },
+     {
+      "symbol": "459580.KS",
+      "weight": 8.0,
+      "name": "KODEX CD금리액티브(합성)"
+     },
+     {
+      "symbol": "IEF",
+      "weight": 7.0,
+      "name": "미국 중기 국채 (IEF)"
+     },
+     {
+      "symbol": "SGOV",
+      "weight": 7.0,
+      "name": "달러 초단기 국채 (SGOV)"
+     },
+     {
+      "symbol": "GLD",
+      "weight": 6.0,
+      "name": "금 (GLD)"
+     },
+     {
+      "symbol": "005930.KS",
+      "weight": 5.0,
+      "name": "삼성전자"
+     },
+     {
+      "symbol": "SCHD",
+      "weight": 5.0,
+      "name": "미국 배당성장 (SCHD)"
+     },
+     {
+      "symbol": "VEA",
+      "weight": 5.0,
+      "name": "미국 외 선진국 (VEA)"
+     },
+     {
+      "symbol": "000660.KS",
+      "weight": 4.0,
+      "name": "SK하이닉스"
+     },
+     {
+      "symbol": "MSFT",
+      "weight": 4.0,
+      "name": "Microsoft"
+     },
+     {
+      "symbol": "005380.KS",
+      "weight": 3.0,
+      "name": "현대차"
+     },
+     {
+      "symbol": "012450.KS",
+      "weight": 3.0,
+      "name": "한화에어로스페이스"
+     },
+     {
+      "symbol": "105560.KS",
+      "weight": 3.0,
+      "name": "KB금융"
+     },
+     {
+      "symbol": "114260.KS",
+      "weight": 3.0,
+      "name": "KODEX 국고채3년"
+     },
+     {
+      "symbol": "BRK-B",
+      "weight": 3.0,
+      "name": "Berkshire Hathaway B"
+     },
+     {
+      "symbol": "GOOGL",
+      "weight": 3.0,
+      "name": "Alphabet"
+     },
+     {
+      "symbol": "LLY",
+      "weight": 3.0,
+      "name": "Eli Lilly"
+     },
+     {
+      "symbol": "NVDA",
+      "weight": 3.0,
+      "name": "NVIDIA"
+     },
+     {
+      "symbol": "TSM",
+      "weight": 3.0,
+      "name": "TSMC (ADR)"
+     },
+     {
+      "symbol": "207940.KS",
+      "weight": 2.0,
+      "name": "삼성바이오로직스"
+     },
+     {
+      "symbol": "453870.KS",
+      "weight": 2.0,
+      "name": "TIGER 인도니프티50"
+     },
+     {
+      "symbol": "ASML",
+      "weight": 2.0,
+      "name": "ASML"
+     },
+     {
+      "symbol": "COST",
+      "weight": 2.0,
+      "name": "Costco"
+     },
+     {
+      "symbol": "JPM",
+      "weight": 2.0,
+      "name": "JPMorgan"
+     },
+     {
+      "symbol": "TIP",
+      "weight": 2.0,
+      "name": "미국 물가연동채 (TIP)"
+     }
+    ],
+    "removed": [],
+    "increased": [],
+    "decreased": []
+   },
+   "dropped": [],
+   "cut": [],
+   "average": null,
+   "min_votes": null,
+   "weights": {
+    "VOO": 10.0,
+    "459580.KS": 8.0,
+    "SGOV": 7.0,
+    "IEF": 7.0,
+    "GLD": 6.0,
+    "005930.KS": 5.0,
+    "SCHD": 5.0,
+    "VEA": 5.0,
+    "000660.KS": 4.0,
+    "MSFT": 4.0,
+    "005380.KS": 3.0,
+    "105560.KS": 3.0,
+    "012450.KS": 3.0,
+    "GOOGL": 3.0,
+    "NVDA": 3.0,
+    "TSM": 3.0,
+    "LLY": 3.0,
+    "BRK-B": 3.0,
+    "114260.KS": 3.0,
+    "207940.KS": 2.0,
+    "ASML": 2.0,
+    "JPM": 2.0,
+    "COST": 2.0,
+    "453870.KS": 2.0,
+    "TIP": 2.0
+   },
+   "cash": 0.0,
+   "proposals": {}
+  },
+  {
+   "date": "2026-12-04",
+   "title": "2026-12-04 포트폴리오 회의",
+   "note": "",
+   "overrides": {},
+   "source": "proposals",
+   "submitted": [
+    "chae",
+    "choi",
+    "choijh",
+    "hong",
+    "yoo"
+   ],
+   "carried": [],
+   "base": "2026-12-03",
+   "end": "2026-12-03",
+   "turnover": 94.04,
+   "changes": {
+    "added": [
+     {
+      "symbol": "CIBR",
+      "weight": 13.0,
+      "name": "사이버보안 (CIBR)"
+     },
+     {
+      "symbol": "QQQ",
+      "weight": 13.0,
+      "name": "나스닥100 (QQQ)"
+     },
+     {
+      "symbol": "005935.KS",
+      "weight": 11.0,
+      "name": "삼성전자우"
+     },
+     {
+      "symbol": "157500.KS",
+      "weight": 9.5,
+      "name": "TIGER 증권"
+     },
+     {
+      "symbol": "396500.KS",
+      "weight": 9.5,
+      "name": "TIGER 반도체TOP10"
+     },
+     {
+      "symbol": "AVGO",
+      "weight": 6.0,
+      "name": "Broadcom"
+     },
+     {
+      "symbol": "SOXX",
+      "weight": 6.0,
+      "name": "미국 반도체 (SOXX)"
+     },
+     {
+      "symbol": "META",
+      "weight": 4.5,
+      "name": "Meta Platforms"
+     }
+    ],
+    "removed": [
+     {
+      "symbol": "VOO",
+      "weight": 10.0,
+      "name": "미국 S&P500 (VOO)"
+     },
+     {
+      "symbol": "459580.KS",
+      "weight": 8.0,
+      "name": "KODEX CD금리액티브(합성)"
+     },
+     {
+      "symbol": "IEF",
+      "weight": 7.0,
+      "name": "미국 중기 국채 (IEF)"
+     },
+     {
+      "symbol": "SGOV",
+      "weight": 7.0,
+      "name": "달러 초단기 국채 (SGOV)"
+     },
+     {
+      "symbol": "GLD",
+      "weight": 6.0,
+      "name": "금 (GLD)"
+     },
+     {
+      "symbol": "005930.KS",
+      "weight": 5.0,
+      "name": "삼성전자"
+     },
+     {
+      "symbol": "SCHD",
+      "weight": 5.0,
+      "name": "미국 배당성장 (SCHD)"
+     },
+     {
+      "symbol": "VEA",
+      "weight": 5.0,
+      "name": "미국 외 선진국 (VEA)"
+     },
+     {
+      "symbol": "000660.KS",
+      "weight": 4.0,
+      "name": "SK하이닉스"
+     },
+     {
+      "symbol": "MSFT",
+      "weight": 4.0,
+      "name": "Microsoft"
+     },
+     {
+      "symbol": "005380.KS",
+      "weight": 3.0,
+      "name": "현대차"
+     },
+     {
+      "symbol": "012450.KS",
+      "weight": 3.0,
+      "name": "한화에어로스페이스"
+     },
+     {
+      "symbol": "105560.KS",
+      "weight": 3.0,
+      "name": "KB금융"
+     },
+     {
+      "symbol": "114260.KS",
+      "weight": 3.0,
+      "name": "KODEX 국고채3년"
+     },
+     {
+      "symbol": "BRK-B",
+      "weight": 3.0,
+      "name": "Berkshire Hathaway B"
+     },
+     {
+      "symbol": "LLY",
+      "weight": 3.0,
+      "name": "Eli Lilly"
+     },
+     {
+      "symbol": "TSM",
+      "weight": 3.0,
+      "name": "TSMC (ADR)"
+     },
+     {
+      "symbol": "207940.KS",
+      "weight": 2.0,
+      "name": "삼성바이오로직스"
+     },
+     {
+      "symbol": "453870.KS",
+      "weight": 2.0,
+      "name": "TIGER 인도니프티50"
+     },
+     {
+      "symbol": "ASML",
+      "weight": 2.0,
+      "name": "ASML"
+     },
+     {
+      "symbol": "COST",
+      "weight": 2.0,
+      "name": "Costco"
+     },
+     {
+      "symbol": "JPM",
+      "weight": 2.0,
+      "name": "JPMorgan"
+     },
+     {
+      "symbol": "TIP",
+      "weight": 2.0,
+      "name": "미국 물가연동채 (TIP)"
+     }
+    ],
+    "increased": [
+     {
+      "symbol": "GOOGL",
+      "from": 3.0,
+      "to": 15.5,
+      "delta": 12.5,
+      "name": "Alphabet"
+     },
+     {
+      "symbol": "NVDA",
+      "from": 3.0,
+      "to": 12.0,
+      "delta": 9.0,
+      "name": "NVIDIA"
+     }
+    ],
+    "decreased": []
+   },
+   "dropped": [],
+   "cut": [
+    {
+     "symbol": "381170.KS",
+     "weight": 4.0,
+     "sector": "지수·빅테크",
+     "region": "해외",
+     "to": [
+      "나스닥100 (QQQ)"
+     ],
+     "name": "TIGER 미국테크TOP10 INDXX",
+     "votes": 1
+    },
+    {
+     "symbol": "BUG",
+     "weight": 4.0,
+     "sector": "사이버보안",
+     "region": "해외",
+     "to": [
+      "사이버보안 (CIBR)"
+     ],
+     "name": "사이버보안 (BUG)",
+     "votes": 1
+    },
+    {
+     "symbol": "MU",
+     "weight": 4.0,
+     "sector": "반도체",
+     "region": "해외",
+     "to": [
+      "NVIDIA",
+      "미국 반도체 (SOXX)",
+      "Broadcom"
+     ],
+     "name": "Micron",
+     "votes": 1
+    },
+    {
+     "symbol": "PLTR",
+     "weight": 4.0,
+     "sector": "AI 소프트웨어",
+     "region": "해외",
+     "to": [
+      "해외 전체"
+     ],
+     "name": "Palantir",
+     "votes": 1
+    },
+    {
+     "symbol": "SPCX",
+     "weight": 4.0,
+     "sector": "우주·방산",
+     "region": "해외",
+     "to": [
+      "해외 전체"
+     ],
+     "name": "SpaceX",
+     "votes": 1
+    },
+    {
+     "symbol": "TSLA",
+     "weight": 4.0,
+     "sector": "모빌리티",
+     "region": "해외",
+     "to": [
+      "해외 전체"
+     ],
+     "name": "Tesla",
+     "votes": 1
+    },
+    {
+     "symbol": "ANT",
+     "weight": 2.0,
+     "sector": "AI 소프트웨어",
+     "region": "해외",
+     "to": [
+      "해외 전체"
+     ],
+     "name": "Anthropic",
+     "votes": 1
+    },
+    {
+     "symbol": "SNDK",
+     "weight": 2.0,
+     "sector": "반도체",
+     "region": "해외",
+     "to": [
+      "NVIDIA",
+      "미국 반도체 (SOXX)",
+      "Broadcom"
+     ],
+     "name": "Sandisk",
+     "votes": 1
+    }
+   ],
+   "average": {
+    "weights": {
+     "GOOGL": 14.0,
+     "CIBR": 8.0,
+     "NVDA": 8.0,
+     "QQQ": 8.0,
+     "005935.KS": 6.0,
+     "157500.KS": 5.0,
+     "396500.KS": 5.0,
+     "381170.KS": 4.0,
+     "AVGO": 4.0,
+     "BUG": 4.0,
+     "META": 4.0,
+     "MU": 4.0,
+     "PLTR": 4.0,
+     "SOXX": 4.0,
+     "SPCX": 4.0,
+     "TSLA": 4.0,
+     "ANT": 2.0,
+     "SNDK": 2.0
+    },
+    "cash": 6.0
+   },
+   "min_votes": 1,
+   "weights": {
+    "GOOGL": 15.5,
+    "QQQ": 13.0,
+    "CIBR": 13.0,
+    "NVDA": 12.0,
+    "005935.KS": 11.0,
+    "396500.KS": 9.5,
+    "157500.KS": 9.5,
+    "SOXX": 6.0,
+    "AVGO": 6.0,
+    "META": 4.5
+   },
+   "cash": 0.0,
+   "proposals": {
+    "chae": [
+     {
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "weight": 20.0,
+      "opinion": "AI 퓨즈 성장성 기대"
+     },
+     {
+      "symbol": "MU",
+      "name": "Micron",
+      "weight": 20.0,
+      "opinion": "가격 메리트, 2027 성장 기대"
+     },
+     {
+      "symbol": "PLTR",
+      "name": "Palantir",
+      "weight": 20.0,
+      "opinion": "AI 소프트웨어 대장"
+     },
+     {
+      "symbol": "CIBR",
+      "name": "사이버보안 (CIBR)",
+      "weight": 20.0,
+      "opinion": "AI 성장에 따른 지속적 보안 이슈"
+     },
+     {
+      "symbol": "SPCX",
+      "name": "SpaceX",
+      "weight": 20.0,
+      "opinion": "테슬라 상장 이후 시너지 발생"
+     }
+    ],
+    "choi": [
+     {
+      "symbol": "QQQ",
+      "name": "나스닥100 (QQQ)",
+      "weight": 20.0,
+      "opinion": "지수 수익률 추종을 위해"
+     },
+     {
+      "symbol": "SOXX",
+      "name": "미국 반도체 (SOXX)",
+      "weight": 20.0,
+      "opinion": "반도체 저평가, 2027 실적개선"
+     },
+     {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "weight": 20.0,
+      "opinion": "구글 TPU 확대에 따른 실적개선"
+     },
+     {
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "weight": 20.0,
+      "opinion": "TPU 자체 사용에 따른 수익성 개선. 플랫폼 기업 최선호주"
+     },
+     {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "weight": 20.0,
+      "opinion": "젠슨황 복귀 및 가격 메리트"
+     }
+    ],
+    "choijh": [
+     {
+      "symbol": "396500.KS",
+      "name": "TIGER 반도체TOP10",
+      "weight": 25.0,
+      "opinion": "(Claude 작성) 국내 반도체 대표 10종목에 집중. 메모리 업황 회복의 수혜를 개별 종목 대신 ETF로 나눠 담음"
+     },
+     {
+      "symbol": "157500.KS",
+      "name": "TIGER 증권",
+      "weight": 25.0,
+      "opinion": "(Claude 작성) 증시 거래대금 증가와 밸류업 정책에 따른 증권사 실적·주주환원 기대"
+     },
+     {
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "weight": 30.0,
+      "opinion": "(Claude 작성) 검색·클라우드·자체 AI 칩(TPU)을 함께 가진 플랫폼 기업. 가장 확신하는 종목이라 최대 비중"
+     },
+     {
+      "symbol": "ANT",
+      "name": "Anthropic",
+      "weight": 10.0,
+      "opinion": "(Claude 작성) 기업용 AI 수요 성장 기대. 11/19 상장 직후라 변동성이 커서 비중 10%로 제한"
+     },
+     {
+      "symbol": "SNDK",
+      "name": "Sandisk",
+      "weight": 10.0,
+      "opinion": "(Claude 작성) 낸드 플래시 업황 회복과 AI 서버 저장장치 수요 증가 기대"
+     }
+    ],
+    "hong": [
+     {
+      "symbol": "005935.KS",
+      "name": "삼성전자우",
+      "weight": 30.0,
+      "opinion": "가격이 싸고, 2027 주주환원 기대"
+     },
+     {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "weight": 20.0,
+      "opinion": "최근 리스크 과함, 단기 반등 가능성"
+     },
+     {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "weight": 20.0,
+      "opinion": "스페이스 합병 관련 단기 가격 반등 가능성"
+     },
+     {
+      "symbol": "CIBR",
+      "name": "사이버보안 (CIBR)",
+      "weight": 20.0,
+      "opinion": "AI 발전 속도에 따른 보안 이슈 지속"
+     }
+    ],
+    "yoo": [
+     {
+      "symbol": "QQQ",
+      "name": "나스닥100 (QQQ)",
+      "weight": 20.0,
+      "opinion": "지수 수익률 추종"
+     },
+     {
+      "symbol": "BUG",
+      "name": "사이버보안 (BUG)",
+      "weight": 20.0,
+      "opinion": "AI 성장에 따른 지속되는 보안 이슈"
+     },
+     {
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "weight": 20.0,
+      "opinion": "플랫폼 최선호주 (AI, 클라우드, 데이터센터 복합기업)"
+     },
+     {
+      "symbol": "381170.KS",
+      "name": "TIGER 미국테크TOP10 INDXX",
+      "weight": 20.0,
+      "opinion": "AI 성장에 빅테크 비중이 필요하다고 봄"
+     }
+    ]
+   }
+  }
+ ],
+ "upcoming": [],
+ "weekly": [
+  {
+   "meeting": "2026-11-27",
+   "from": "2026-11-26",
+   "to": "2026-12-03",
+   "team": 0.026081702796523,
+   "model": 0.02622346803268183,
+   "members": {
+    "choi": null,
+    "hong": null,
+    "yoo": null,
+    "chae": null,
+    "choijh": null
+   },
+   "kospi": 0.13534737000000008,
+   "spx": 0.011995589999999945
+  },
+  {
+   "meeting": "2026-12-04",
+   "from": "2026-12-03",
+   "to": "2026-12-03",
+   "team": 0.0,
+   "model": 0.0,
+   "members": {
+    "choi": 0.0,
+    "hong": 0.0,
+    "yoo": 0.0,
+    "chae": 0.0,
+    "choijh": 0.0
+   },
+   "kospi": 0.0,
+   "spx": 0.0
+  }
+ ],
+ "model": {
+  "weights": {
+   "VOO": 10.0,
+   "459580.KS": 8.0,
+   "SGOV": 7.0,
+   "IEF": 7.0,
+   "GLD": 6.0,
+   "005930.KS": 5.0,
+   "SCHD": 5.0,
+   "VEA": 5.0,
+   "000660.KS": 4.0,
+   "MSFT": 4.0,
+   "005380.KS": 3.0,
+   "105560.KS": 3.0,
+   "012450.KS": 3.0,
+   "GOOGL": 3.0,
+   "NVDA": 3.0,
+   "TSM": 3.0,
+   "LLY": 3.0,
+   "BRK-B": 3.0,
+   "114260.KS": 3.0,
+   "207940.KS": 2.0,
+   "ASML": 2.0,
+   "JPM": 2.0,
+   "COST": 2.0,
+   "453870.KS": 2.0,
+   "TIP": 2.0
+  },
+  "cash": 0.0
+ },
+ "allocation": {
+  "team": {
+   "해외주식": 38.0,
+   "ETF": 51.0,
+   "국내주식": 11.0
+  },
+  "model": {
+   "현금성 자산": 15.0,
+   "국내주식": 20.0,
+   "해외주식": 25.0,
+   "ETF": 40.0
+  }
+ },
+ "breakdown": {
+  "team": {
+   "asset_class": {
+    "해외주식": 38.0,
+    "ETF": 51.0,
+    "국내주식": 11.0
+   },
+   "sector": {
+    "인터넷·플랫폼": 20.0,
+    "지수·빅테크": 13.0,
+    "사이버보안": 13.0,
+    "반도체": 44.5,
+    "금융": 9.5
+   },
+   "region": {
+    "해외": 70.0,
+    "국내": 30.0
+   }
+  },
+  "model": {
+   "asset_class": {
+    "현금성 자산": 15.0,
+    "국내주식": 20.0,
+    "해외주식": 25.0,
+    "ETF": 40.0
+   },
+   "sector": {
+    "현금성": 15.0,
+    "반도체": 17.0,
+    "모빌리티": 3.0,
+    "금융": 8.0,
+    "우주·방산": 3.0,
+    "헬스케어": 5.0,
+    "AI 소프트웨어": 4.0,
+    "인터넷·플랫폼": 3.0,
+    "소비재": 2.0,
+    "지수·빅테크": 22.0,
+    "금": 6.0,
+    "채권": 12.0
+   },
+   "region": {
+    "국내": 31.0,
+    "해외": 69.0
+   }
+  }
+ },
+ "personal": {
+  "choi": {
+   "submitted": "2026-12-04",
+   "cash": 0.0,
+   "picks": [
+    {
+     "symbol": "QQQ",
+     "name": "나스닥100 (QQQ)",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "지수 수익률 추종을 위해",
+     "sector": "지수·빅테크",
+     "region": "해외",
+     "asset_class": "ETF",
+     "in_team": true,
+     "base_price": 672.16,
+     "last_price": 672.16,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.04068668458547364,
+      "1개월": -0.03861222647050511,
+      "3개월": -0.09117901638384929,
+      "6개월": -0.21816449544924055
+     }
+    },
+    {
+     "symbol": "SOXX",
+     "name": "미국 반도체 (SOXX)",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "반도체 저평가, 2027 실적개선",
+     "sector": "반도체",
+     "region": "해외",
+     "asset_class": "ETF",
+     "in_team": true,
+     "base_price": 147.3,
+     "last_price": 147.3,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.1296639752783102,
+      "1개월": -0.0685382270701268,
+      "3개월": -0.14615750181383036,
+      "6개월": -0.3684021792619112
+     }
+    },
+    {
+     "symbol": "AVGO",
+     "name": "Broadcom",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "구글 TPU 확대에 따른 실적개선",
+     "sector": "반도체",
+     "region": "해외",
+     "asset_class": "해외주식",
+     "in_team": true,
+     "base_price": 344.08,
+     "last_price": 344.08,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.12249293647301651,
+      "1개월": 0.015419061153026492,
+      "3개월": -0.0651819505440484,
+      "6개월": -0.29242741458886223
+     }
+    },
+    {
+     "symbol": "GOOGL",
+     "name": "Alphabet",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "TPU 자체 사용에 따른 수익성 개선. 플랫폼 기업 최선호주",
+     "sector": "인터넷·플랫폼",
+     "region": "해외",
+     "asset_class": "해외주식",
+     "in_team": true,
+     "base_price": 291.71,
+     "last_price": 291.71,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.04837886118757728,
+      "1개월": 0.021035270130301376,
+      "3개월": -0.17349292347869438,
+      "6개월": -0.324821020037557
+     }
+    },
+    {
+     "symbol": "NVDA",
+     "name": "NVIDIA",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "젠슨황 복귀 및 가격 메리트",
+     "sector": "반도체",
+     "region": "해외",
+     "asset_class": "해외주식",
+     "in_team": true,
+     "base_price": 150.57,
+     "last_price": 150.57,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": -0.010154800752245285,
+      "1개월": -0.2859757319870986,
+      "3개월": -0.360445201250832,
+      "6개월": -0.4067996442110492
+     }
+    }
+   ],
+   "base": "2026-12-03",
+   "since": "2026-12-03",
+   "cum_ret": 0.0,
+   "period_ret": 0.0,
+   "lookback": {
+    "1주": {
+     "ret": 0.06621353135442647,
+     "missing": []
+    },
+    "1개월": {
+     "ret": -0.07133437084888053,
+     "missing": []
+    },
+    "3개월": {
+     "ret": -0.1672913186942509,
+     "missing": []
+    },
+    "6개월": {
+     "ret": -0.322122950709724,
+     "missing": []
+    }
+   },
+   "breakdown": {
+    "asset_class": {
+     "ETF": 40.0,
+     "해외주식": 60.0
+    },
+    "sector": {
+     "지수·빅테크": 20.0,
+     "반도체": 60.0,
+     "인터넷·플랫폼": 20.0
+    },
+    "region": {
+     "해외": 100.0
+    }
+   }
+  },
+  "hong": {
+   "submitted": "2026-12-04",
+   "cash": 10.0,
+   "picks": [
+    {
+     "symbol": "005935.KS",
+     "name": "삼성전자우",
+     "weight": 30.0,
+     "currency": "KRW",
+     "opinion": "가격이 싸고, 2027 주주환원 기대",
+     "sector": "반도체",
+     "region": "국내",
+     "asset_class": "국내주식",
+     "in_team": true,
+     "base_price": 164900.0,
+     "last_price": 164900.0,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.20364963503649625,
+      "1개월": -0.03904428904428903,
+      "3개월": -0.10429114611624113,
+      "6개월": -0.2504545454545455
+     }
+    },
+    {
+     "symbol": "NVDA",
+     "name": "NVIDIA",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "최근 리스크 과함, 단기 반등 가능성",
+     "sector": "반도체",
+     "region": "해외",
+     "asset_class": "해외주식",
+     "in_team": true,
+     "base_price": 150.57,
+     "last_price": 150.57,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": -0.010154800752245285,
+      "1개월": -0.2859757319870986,
+      "3개월": -0.360445201250832,
+      "6개월": -0.4067996442110492
+     }
+    },
+    {
+     "symbol": "TSLA",
+     "name": "Tesla",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "스페이스 합병 관련 단기 가격 반등 가능성",
+     "sector": "모빌리티",
+     "region": "해외",
+     "asset_class": "해외주식",
+     "in_team": false,
+     "base_price": 424.76,
+     "last_price": 424.76,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.09670211286392383,
+      "1개월": 0.04474252843619109,
+      "3개월": 0.09511338458700824,
+      "6개월": -0.12555532759170918
+     }
+    },
+    {
+     "symbol": "CIBR",
+     "name": "사이버보안 (CIBR)",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "AI 발전 속도에 따른 보안 이슈 지속",
+     "sector": "사이버보안",
+     "region": "해외",
+     "asset_class": "ETF",
+     "in_team": true,
+     "base_price": 110.74,
+     "last_price": 110.74,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.14616569829818182,
+      "1개월": 0.11645928529406668,
+      "3개월": 0.12732972743581117,
+      "6개월": 0.051791188932183374
+     }
+    }
+   ],
+   "base": "2026-12-03",
+   "since": "2026-12-03",
+   "cum_ret": 0.0,
+   "period_ret": 0.0,
+   "lookback": {
+    "1주": {
+     "ret": 0.10763749259292095,
+     "missing": []
+    },
+    "1개월": {
+     "ret": -0.03666807036465486,
+     "missing": []
+    },
+    "3개월": {
+     "ret": -0.05888776168047487,
+     "missing": []
+    },
+    "6개월": {
+     "ret": -0.17124912021047864,
+     "missing": []
+    }
+   },
+   "breakdown": {
+    "asset_class": {
+     "국내주식": 30.0,
+     "해외주식": 40.0,
+     "ETF": 20.0,
+     "현금": 10.0
+    },
+    "sector": {
+     "반도체": 50.0,
+     "모빌리티": 20.0,
+     "사이버보안": 20.0,
+     "현금": 10.0
+    },
+    "region": {
+     "국내": 30.0,
+     "해외": 60.0,
+     "현금": 10.0
+    }
+   }
+  },
+  "yoo": {
+   "submitted": "2026-12-04",
+   "cash": 20.0,
+   "picks": [
+    {
+     "symbol": "QQQ",
+     "name": "나스닥100 (QQQ)",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "지수 수익률 추종",
+     "sector": "지수·빅테크",
+     "region": "해외",
+     "asset_class": "ETF",
+     "in_team": true,
+     "base_price": 672.16,
+     "last_price": 672.16,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.04068668458547364,
+      "1개월": -0.03861222647050511,
+      "3개월": -0.09117901638384929,
+      "6개월": -0.21816449544924055
+     }
+    },
+    {
+     "symbol": "BUG",
+     "name": "사이버보안 (BUG)",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "AI 성장에 따른 지속되는 보안 이슈",
+     "sector": "사이버보안",
+     "region": "해외",
+     "asset_class": "ETF",
+     "in_team": false,
+     "base_price": 56.73,
+     "last_price": 56.73,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.16926252552932786,
+      "1개월": 0.18736054426880266,
+      "3개월": 0.3210515258102813,
+      "6개월": 0.3400139404770861
+     }
+    },
+    {
+     "symbol": "GOOGL",
+     "name": "Alphabet",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "플랫폼 최선호주 (AI, 클라우드, 데이터센터 복합기업)",
+     "sector": "인터넷·플랫폼",
+     "region": "해외",
+     "asset_class": "해외주식",
+     "in_team": true,
+     "base_price": 291.71,
+     "last_price": 291.71,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.04837886118757728,
+      "1개월": 0.021035270130301376,
+      "3개월": -0.17349292347869438,
+      "6개월": -0.324821020037557
+     }
+    },
+    {
+     "symbol": "381170.KS",
+     "name": "TIGER 미국테크TOP10 INDXX",
+     "weight": 20.0,
+     "currency": "KRW",
+     "opinion": "AI 성장에 빅테크 비중이 필요하다고 봄",
+     "sector": "지수·빅테크",
+     "region": "해외",
+     "asset_class": "ETF",
+     "in_team": false,
+     "base_price": 27250.0,
+     "last_price": 27250.0,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.017170586039567004,
+      "1개월": -0.03981677237491188,
+      "3개월": -0.10361842105263153,
+      "6개월": -0.2143577915525443
+     }
+    }
+   ],
+   "base": "2026-12-03",
+   "since": "2026-12-03",
+   "cum_ret": 0.0,
+   "period_ret": 0.0,
+   "lookback": {
+    "1주": {
+     "ret": 0.05509973146838916,
+     "missing": []
+    },
+    "1개월": {
+     "ret": 0.025993363110737404,
+     "missing": []
+    },
+    "3개월": {
+     "ret": -0.00944776702097878,
+     "missing": []
+    },
+    "6개월": {
+     "ret": -0.08346587331245114,
+     "missing": []
+    }
+   },
+   "breakdown": {
+    "asset_class": {
+     "ETF": 60.0,
+     "해외주식": 20.0,
+     "현금": 20.0
+    },
+    "sector": {
+     "지수·빅테크": 40.0,
+     "사이버보안": 20.0,
+     "인터넷·플랫폼": 20.0,
+     "현금": 20.0
+    },
+    "region": {
+     "해외": 80.0,
+     "현금": 20.0
+    }
+   }
+  },
+  "chae": {
+   "submitted": "2026-12-04",
+   "cash": 0.0,
+   "picks": [
+    {
+     "symbol": "META",
+     "name": "Meta Platforms",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "AI 퓨즈 성장성 기대",
+     "sector": "인터넷·플랫폼",
+     "region": "해외",
+     "asset_class": "해외주식",
+     "in_team": true,
+     "base_price": 627.51,
+     "last_price": 627.51,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.00985210943595538,
+      "1개월": -0.00961955057777697,
+      "3개월": -0.002902957470613532,
+      "6개월": -0.13862795571581843
+     }
+    },
+    {
+     "symbol": "MU",
+     "name": "Micron",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "가격 메리트, 2027 성장 기대",
+     "sector": "반도체",
+     "region": "해외",
+     "asset_class": "해외주식",
+     "in_team": false,
+     "base_price": 761.1,
+     "last_price": 761.1,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.24243955955937602,
+      "1개월": -0.12759368009487415,
+      "3개월": -0.22921339399289598,
+      "6개월": -0.3417139078039353
+     }
+    },
+    {
+     "symbol": "PLTR",
+     "name": "Palantir",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "AI 소프트웨어 대장",
+     "sector": "AI 소프트웨어",
+     "region": "해외",
+     "asset_class": "해외주식",
+     "in_team": false,
+     "base_price": 181.77,
+     "last_price": 181.77,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.09057137239118829,
+      "1개월": 0.01574947311379704,
+      "3개월": -0.033685653664526916,
+      "6개월": 0.1050569318296668
+     }
+    },
+    {
+     "symbol": "CIBR",
+     "name": "사이버보안 (CIBR)",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "AI 성장에 따른 지속적 보안 이슈",
+     "sector": "사이버보안",
+     "region": "해외",
+     "asset_class": "ETF",
+     "in_team": true,
+     "base_price": 110.74,
+     "last_price": 110.74,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.14616569829818182,
+      "1개월": 0.11645928529406668,
+      "3개월": 0.12732972743581117,
+      "6개월": 0.051791188932183374
+     }
+    },
+    {
+     "symbol": "SPCX",
+     "name": "SpaceX",
+     "weight": 20.0,
+     "currency": "USD",
+     "opinion": "테슬라 상장 이후 시너지 발생",
+     "sector": "우주·방산",
+     "region": "해외",
+     "asset_class": "해외주식",
+     "in_team": false,
+     "base_price": 138.74,
+     "last_price": 138.74,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.06852470006549316,
+      "1개월": -0.03767275549204474,
+      "3개월": -0.10092828418302735,
+      "6개월": null
+     }
+    }
+   ],
+   "base": "2026-12-03",
+   "since": "2026-12-03",
+   "cum_ret": 0.0,
+   "period_ret": 0.0,
+   "lookback": {
+    "1주": {
+     "ret": 0.11151068795003893,
+     "missing": []
+    },
+    "1개월": {
+     "ret": -0.008535445551366424,
+     "missing": []
+    },
+    "3개월": {
+     "ret": -0.04788011237505053,
+     "missing": []
+    },
+    "6개월": {
+     "ret": -0.06469874855158071,
+     "missing": [
+      "SPCX"
+     ]
+    }
+   },
+   "breakdown": {
+    "asset_class": {
+     "해외주식": 80.0,
+     "ETF": 20.0
+    },
+    "sector": {
+     "인터넷·플랫폼": 20.0,
+     "반도체": 20.0,
+     "AI 소프트웨어": 20.0,
+     "사이버보안": 20.0,
+     "우주·방산": 20.0
+    },
+    "region": {
+     "해외": 100.0
+    }
+   }
+  },
+  "choijh": {
+   "submitted": "2026-12-04",
+   "cash": 0.0,
+   "picks": [
+    {
+     "symbol": "GOOGL",
+     "name": "Alphabet",
+     "weight": 30.0,
+     "currency": "USD",
+     "opinion": "(Claude 작성) 검색·클라우드·자체 AI 칩(TPU)을 함께 가진 플랫폼 기업. 가장 확신하는 종목이라 최대 비중",
+     "sector": "인터넷·플랫폼",
+     "region": "해외",
+     "asset_class": "해외주식",
+     "in_team": true,
+     "base_price": 291.71,
+     "last_price": 291.71,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.04837886118757728,
+      "1개월": 0.021035270130301376,
+      "3개월": -0.17349292347869438,
+      "6개월": -0.324821020037557
+     }
+    },
+    {
+     "symbol": "396500.KS",
+     "name": "TIGER 반도체TOP10",
+     "weight": 25.0,
+     "currency": "KRW",
+     "opinion": "(Claude 작성) 국내 반도체 대표 10종목에 집중. 메모리 업황 회복의 수혜를 개별 종목 대신 ETF로 나눠 담음",
+     "sector": "반도체",
+     "region": "국내",
+     "asset_class": "ETF",
+     "in_team": true,
+     "base_price": 28700.0,
+     "last_price": 28700.0,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.24809741248097406,
+      "1개월": -0.03707431638986747,
+      "3개월": -0.14058990866896237,
+      "6개월": -0.4581327291607665
+     }
+    },
+    {
+     "symbol": "157500.KS",
+     "name": "TIGER 증권",
+     "weight": 25.0,
+     "currency": "KRW",
+     "opinion": "(Claude 작성) 증시 거래대금 증가와 밸류업 정책에 따른 증권사 실적·주주환원 기대",
+     "sector": "금융",
+     "region": "국내",
+     "asset_class": "ETF",
+     "in_team": true,
+     "base_price": 10840.0,
+     "last_price": 10840.0,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.23814962878355228,
+      "1개월": 0.10050761421319798,
+      "3개월": -0.10708401976935744,
+      "6개월": -0.399279578830701
+     }
+    },
+    {
+     "symbol": "ANT",
+     "name": "Anthropic",
+     "weight": 10.0,
+     "currency": "USD",
+     "opinion": "(Claude 작성) 기업용 AI 수요 성장 기대. 11/19 상장 직후라 변동성이 커서 비중 10%로 제한",
+     "sector": "AI 소프트웨어",
+     "region": "해외",
+     "asset_class": "해외주식",
+     "in_team": false,
+     "base_price": 121.04,
+     "last_price": 121.04,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.43495958932177015,
+      "1개월": null,
+      "3개월": null,
+      "6개월": null
+     }
+    },
+    {
+     "symbol": "SNDK",
+     "name": "Sandisk",
+     "weight": 10.0,
+     "currency": "USD",
+     "opinion": "(Claude 작성) 낸드 플래시 업황 회복과 AI 서버 저장장치 수요 증가 기대",
+     "sector": "반도체",
+     "region": "해외",
+     "asset_class": "해외주식",
+     "in_team": false,
+     "base_price": 101.12,
+     "last_price": 101.12,
+     "period_ret": 0.0,
+     "contribution": 0.0,
+     "lookback": {
+      "1주": 0.34830728677805967,
+      "1개월": -0.29614673592435226,
+      "3개월": -0.4951875780436422,
+      "6개월": -0.6039722246874368
+     }
+    }
+   ],
+   "base": "2026-12-03",
+   "since": "2026-12-03",
+   "cum_ret": 0.0,
+   "period_ret": 0.0,
+   "lookback": {
+    "1주": {
+     "ret": 0.21440210628238776,
+     "missing": []
+    },
+    "1개월": {
+     "ret": -0.007445768097512184,
+     "missing": [
+      "ANT"
+     ]
+    },
+    "3개월": {
+     "ret": -0.16348511695755247,
+     "missing": [
+      "ANT"
+     ]
+    },
+    "6개월": {
+     "ret": -0.37219660547787764,
+     "missing": [
+      "ANT"
+     ]
+    }
+   },
+   "breakdown": {
+    "asset_class": {
+     "ETF": 50.0,
+     "해외주식": 50.0
+    },
+    "sector": {
+     "반도체": 35.0,
+     "금융": 25.0,
+     "인터넷·플랫폼": 30.0,
+     "AI 소프트웨어": 10.0
+    },
+    "region": {
+     "국내": 50.0,
+     "해외": 50.0
+    }
+   }
+  }
+ },
+ "lookback": {
+  "team": {
+   "1주": {
+    "ret": 0.11473864557252242,
+    "missing": []
+   },
+   "1개월": {
+    "ret": -0.02282524155387348,
+    "missing": []
+   },
+   "3개월": {
+    "ret": -0.11325728435461967,
+    "missing": []
+   },
+   "6개월": {
+    "ret": -0.2756839481558123,
+    "missing": []
+   }
+  },
+  "model": {
+   "1주": {
+    "ret": 0.026081702796522947,
+    "missing": []
+   },
+   "1개월": {
+    "ret": -0.03945228759046442,
+    "missing": []
+   },
+   "3개월": {
+    "ret": -0.0893843335542532,
+    "missing": []
+   },
+   "6개월": {
+    "ret": -0.17746310390202594,
+    "missing": []
+   }
+  }
+ },
+ "catalog": {
+  "459580.KS": {
+   "name": "KODEX CD금리액티브(합성)",
+   "asset_class": "현금성 자산",
+   "currency": "KRW",
+   "sector": "현금성",
+   "region": "국내",
+   "etf": false
+  },
+  "SGOV": {
+   "name": "달러 초단기 국채 (SGOV)",
+   "asset_class": "현금성 자산",
+   "currency": "USD",
+   "sector": "현금성",
+   "region": "해외",
+   "etf": false
+  },
+  "005930.KS": {
+   "name": "삼성전자",
+   "asset_class": "국내주식",
+   "currency": "KRW",
+   "sector": "반도체",
+   "region": "국내",
+   "etf": false
+  },
+  "000660.KS": {
+   "name": "SK하이닉스",
+   "asset_class": "국내주식",
+   "currency": "KRW",
+   "sector": "반도체",
+   "region": "국내",
+   "etf": false
+  },
+  "005380.KS": {
+   "name": "현대차",
+   "asset_class": "국내주식",
+   "currency": "KRW",
+   "sector": "모빌리티",
+   "region": "국내",
+   "etf": false
+  },
+  "105560.KS": {
+   "name": "KB금융",
+   "asset_class": "국내주식",
+   "currency": "KRW",
+   "sector": "금융",
+   "region": "국내",
+   "etf": false
+  },
+  "012450.KS": {
+   "name": "한화에어로스페이스",
+   "asset_class": "국내주식",
+   "currency": "KRW",
+   "sector": "우주·방산",
+   "region": "국내",
+   "etf": false
+  },
+  "207940.KS": {
+   "name": "삼성바이오로직스",
+   "asset_class": "국내주식",
+   "currency": "KRW",
+   "sector": "헬스케어",
+   "region": "국내",
+   "etf": false
+  },
+  "MSFT": {
+   "name": "Microsoft",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "AI 소프트웨어",
+   "region": "해외",
+   "etf": false
+  },
+  "GOOGL": {
+   "name": "Alphabet",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "인터넷·플랫폼",
+   "region": "해외",
+   "etf": false
+  },
+  "NVDA": {
+   "name": "NVIDIA",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "반도체",
+   "region": "해외",
+   "etf": false
+  },
+  "TSM": {
+   "name": "TSMC (ADR)",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "반도체",
+   "region": "해외",
+   "etf": false
+  },
+  "ASML": {
+   "name": "ASML",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "반도체",
+   "region": "해외",
+   "etf": false
+  },
+  "LLY": {
+   "name": "Eli Lilly",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "헬스케어",
+   "region": "해외",
+   "etf": false
+  },
+  "BRK-B": {
+   "name": "Berkshire Hathaway B",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "금융",
+   "region": "해외",
+   "etf": false
+  },
+  "JPM": {
+   "name": "JPMorgan",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "금융",
+   "region": "해외",
+   "etf": false
+  },
+  "COST": {
+   "name": "Costco",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "소비재",
+   "region": "해외",
+   "etf": false
+  },
+  "VOO": {
+   "name": "미국 S&P500 (VOO)",
+   "asset_class": "ETF",
+   "currency": "USD",
+   "sector": "지수·빅테크",
+   "region": "해외",
+   "etf": true
+  },
+  "SCHD": {
+   "name": "미국 배당성장 (SCHD)",
+   "asset_class": "ETF",
+   "currency": "USD",
+   "sector": "지수·빅테크",
+   "region": "해외",
+   "etf": true
+  },
+  "VEA": {
+   "name": "미국 외 선진국 (VEA)",
+   "asset_class": "ETF",
+   "currency": "USD",
+   "sector": "지수·빅테크",
+   "region": "해외",
+   "etf": true
+  },
+  "453870.KS": {
+   "name": "TIGER 인도니프티50",
+   "asset_class": "ETF",
+   "currency": "KRW",
+   "sector": "지수·빅테크",
+   "region": "해외",
+   "etf": true
+  },
+  "GLD": {
+   "name": "금 (GLD)",
+   "asset_class": "ETF",
+   "currency": "USD",
+   "sector": "금",
+   "region": "해외",
+   "etf": true
+  },
+  "IEF": {
+   "name": "미국 중기 국채 (IEF)",
+   "asset_class": "ETF",
+   "currency": "USD",
+   "sector": "채권",
+   "region": "해외",
+   "etf": true
+  },
+  "TIP": {
+   "name": "미국 물가연동채 (TIP)",
+   "asset_class": "ETF",
+   "currency": "USD",
+   "sector": "채권",
+   "region": "해외",
+   "etf": true
+  },
+  "114260.KS": {
+   "name": "KODEX 국고채3년",
+   "asset_class": "ETF",
+   "currency": "KRW",
+   "sector": "채권",
+   "region": "국내",
+   "etf": true
+  },
+  "META": {
+   "name": "Meta Platforms",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "인터넷·플랫폼",
+   "region": "해외",
+   "etf": false
+  },
+  "MU": {
+   "name": "Micron",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "반도체",
+   "region": "해외",
+   "etf": false
+  },
+  "PLTR": {
+   "name": "Palantir",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "AI 소프트웨어",
+   "region": "해외",
+   "etf": false
+  },
+  "CIBR": {
+   "name": "사이버보안 (CIBR)",
+   "asset_class": "ETF",
+   "currency": "USD",
+   "sector": "사이버보안",
+   "region": "해외",
+   "etf": true
+  },
+  "SPCX": {
+   "name": "SpaceX",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "우주·방산",
+   "region": "해외",
+   "etf": false
+  },
+  "QQQ": {
+   "name": "나스닥100 (QQQ)",
+   "asset_class": "ETF",
+   "currency": "USD",
+   "sector": "지수·빅테크",
+   "region": "해외",
+   "etf": true
+  },
+  "SOXX": {
+   "name": "미국 반도체 (SOXX)",
+   "asset_class": "ETF",
+   "currency": "USD",
+   "sector": "반도체",
+   "region": "해외",
+   "etf": true
+  },
+  "AVGO": {
+   "name": "Broadcom",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "반도체",
+   "region": "해외",
+   "etf": false
+  },
+  "396500.KS": {
+   "name": "TIGER 반도체TOP10",
+   "asset_class": "ETF",
+   "currency": "KRW",
+   "sector": "반도체",
+   "region": "국내",
+   "etf": true
+  },
+  "157500.KS": {
+   "name": "TIGER 증권",
+   "asset_class": "ETF",
+   "currency": "KRW",
+   "sector": "금융",
+   "region": "국내",
+   "etf": true
+  },
+  "ANT": {
+   "name": "Anthropic",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "AI 소프트웨어",
+   "region": "해외",
+   "etf": false
+  },
+  "SNDK": {
+   "name": "Sandisk",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "반도체",
+   "region": "해외",
+   "etf": false
+  },
+  "005935.KS": {
+   "name": "삼성전자우",
+   "asset_class": "국내주식",
+   "currency": "KRW",
+   "sector": "반도체",
+   "region": "국내",
+   "etf": false
+  },
+  "TSLA": {
+   "name": "Tesla",
+   "asset_class": "해외주식",
+   "currency": "USD",
+   "sector": "모빌리티",
+   "region": "해외",
+   "etf": false
+  },
+  "BUG": {
+   "name": "사이버보안 (BUG)",
+   "asset_class": "ETF",
+   "currency": "USD",
+   "sector": "사이버보안",
+   "region": "해외",
+   "etf": true
+  },
+  "381170.KS": {
+   "name": "TIGER 미국테크TOP10 INDXX",
+   "asset_class": "ETF",
+   "currency": "KRW",
+   "sector": "지수·빅테크",
+   "region": "해외",
+   "etf": true
+  }
+ },
+ "warnings": []
+}

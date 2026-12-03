@@ -1,0 +1,6 @@
+symbol,name,asset_class,currency,weight,opinion
+396500.KS,TIGER 반도체TOP10,ETF,KRW,25,"(Claude 작성) 국내 반도체 대표 10종목에 집중. 메모리 업황 회복의 수혜를 개별 종목 대신 ETF로 나눠 담음"
+157500.KS,TIGER 증권,ETF,KRW,25,"(Claude 작성) 증시 거래대금 증가와 밸류업 정책에 따른 증권사 실적·주주환원 기대"
+GOOGL,Alphabet,해외주식,USD,30,"(Claude 작성) 검색·클라우드·자체 AI 칩(TPU)을 함께 가진 플랫폼 기업. 가장 확신하는 종목이라 최대 비중"
+ANT,Anthropic,해외주식,USD,10,"(Claude 작성) 기업용 AI 수요 성장 기대. 11/19 상장 직후라 변동성이 커서 비중 10%로 제한"
+SNDK,Sandisk,해외주식,USD,10,"(Claude 작성) 낸드 플래시 업황 회복과 AI 서버 저장장치 수요 증가 기대"

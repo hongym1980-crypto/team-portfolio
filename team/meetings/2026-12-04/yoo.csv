@@ -1,0 +1,6 @@
+symbol,name,asset_class,currency,weight,opinion
+QQQ,나스닥100 (QQQ),ETF,USD,20,지수 수익률 추종
+BUG,사이버보안 (BUG),ETF,USD,20,AI 성장에 따른 지속되는 보안 이슈
+GOOGL,Alphabet,해외주식,USD,20,"플랫폼 최선호주 (AI, 클라우드, 데이터센터 복합기업)"
+381170.KS,TIGER 미국테크TOP10 INDXX,ETF,KRW,20,AI 성장에 빅테크 비중이 필요하다고 봄
+# 현금 20%: 비중 합 80% → 나머지 20%는 자동으로 현금. 현금은 항상 10~30% 보유 예정

@@ -1,0 +1,14 @@
+{
+ "port": 8770,
+ "base_amount": 100000000,
+ "price_color": "global",
+ "loss_alert_pct": -10,
+ "gain_alert_pct": 20,
+ "drift_alert_pp": 2,
+ "class_drift_alert_pp": 5,
+ "move_alert_pct": 5,
+ "benchmarks": {
+  "^KS11": "코스피",
+  "^GSPC": "S&P 500"
+ }
+}
