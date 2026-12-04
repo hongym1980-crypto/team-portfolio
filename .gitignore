@@ -7,3 +7,5 @@ logs/
 .claude/settings.local.json
 .claude/
 웹대시보드_원본/
+# 자동 업데이트(GitHub Actions)는 workflow 권한이 생기면 올립니다. 지금은 주간 업데이트.bat 로 직접 올림
+.github/

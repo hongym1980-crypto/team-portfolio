@@ -43,26 +43,19 @@
 
 ## GitHub로 공유
 
-1. 저장소를 만들고 이 폴더를 올립니다(`.gitignore`가 `logs/`, `포트폴리오 기록/` 백업을 제외합니다).
-2. **Settings → Pages**: Branch `main`, 폴더 `/ (root)` → `https://<아이디>.github.io/<저장소>/`가 팀 대시보드가 됩니다.
-3. **Settings → Actions → General → Workflow permissions**: *Read and write* 선택.
-4. 팀원을 **Collaborator**로 초대합니다(이슈 제안은 협업자만 반영됩니다).
-5. Issues에 `종목제안` 라벨이 없으면 만듭니다.
-
-| 워크플로 | 하는 일 |
-|---|---|
-| `시세 업데이트` (`update.yml`) | 평일 07:00·16:00(한국시간), `team/`이 바뀔 때, 수동 실행 시 → 테스트 → 시세 수집 → 팀·모델 수익률 계산 → `data/` 커밋 |
-| `종목 제안 반영` (`proposal.yml`) | `종목제안` 이슈 → CSV 저장 → 다시 계산 → 커밋 → 이슈에 결과 댓글 |
-
-공개 저장소면 포트폴리오와 의견이 누구에게나 보입니다. 비공개 저장소의 Pages는 유료 요금제가 필요합니다.
+- 저장소: https://github.com/hongym1980-crypto/team-portfolio (공개)
+- 대시보드: https://hongym1980-crypto.github.io/team-portfolio/ (Settings → Pages: `main` / root)
+- **매주 금요일 회의 후 `주간 업데이트.bat`** 을 실행합니다: 시세 받기 → 팀 포트폴리오 다시 계산 → commit → push. 1~2분 뒤 대시보드에 반영됩니다.
+- 공개 저장소라 포트폴리오와 의견이 누구에게나 보입니다. 비공개로 바꾸면 무료 요금제에서는 Pages가 꺼집니다.
+- GitHub Actions 자동화(`.github/` — 금요일 자동 시세 업데이트, 이슈로 종목 제안)는 아직 올리지 않았습니다(`.gitignore`). 쓰려면 `gh auth refresh -h github.com -s workflow`로 권한을 추가한 뒤 `.gitignore`에서 `.github/`를 빼고 올리고, Settings → Actions → General → Workflow permissions를 *Read and write*로 바꿉니다.
 
 ## 로컬 실행
 
 - **포트폴리오 실행.bat** – 서버를 켜고 팀 대시보드를 엽니다(http://localhost:8770). 모델 포트폴리오 편입·편출·편집은 여기서 저장합니다. 팀 화면의 **제안 다시 통합** 버튼으로 CSV를 고친 뒤 바로 다시 계산할 수 있습니다.
-- **시세 업데이트.bat** – 시세 수집 후 팀 수익률까지 다시 계산합니다. 작업 스케줄러 `PortfolioPriceUpdate`가 평일 07:30에 실행합니다(`logs/auto_update.log`).
+- **주간 업데이트.bat** – 시세 수집·재계산 후 GitHub에 올립니다(금요일 회의 후).
+- **시세 업데이트.bat** – 시세 수집 후 팀 수익률까지 다시 계산합니다(GitHub에는 올리지 않음). 작업 스케줄러 `PortfolioPriceUpdate`가 평일 07:30에 실행합니다(`logs/auto_update.log`).
 - `python team_tool.py build` – 시세는 그대로 두고 팀 포트폴리오만 다시 계산.
 - `python -m pytest tests -q` – 통합·수익률 계산 테스트.
-- GitHub Actions도 시세를 커밋하므로, 로컬에서 고치기 전에는 `git pull`을 먼저 하세요.
 
 ## 파일
 
