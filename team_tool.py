@@ -143,7 +143,8 @@ def decide(meetings, model_vs, settings, warnings, catalog=None):
         if effective and settings.get("max_holdings") and catalog is not None:
             try:
                 cut = E.condense(weights, catalog, int(settings["max_holdings"]), settings.get("region_targets"),
-                                 float(settings.get("round_step") or 0.5))
+                                 float(settings.get("round_step") or 0.5),
+                                 held=set(prev_weights["weights"]) if prev_weights else None)
                 weights, cash = cut["weights"], cut["cash"]
             except ValueError as e:
                 warnings.append(f"{m['date']}: 압축 실패 → 평균 비중 그대로 사용 ({e})")

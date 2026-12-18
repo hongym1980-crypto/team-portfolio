@@ -1,0 +1,11 @@
+symbol,name,asset_class,currency,weight,opinion
+GOOGL,Alphabet,해외주식,USD,15.5,
+QQQ,나스닥100 (QQQ),ETF,USD,13.0,
+CIBR,사이버보안 (CIBR),ETF,USD,13.0,
+NVDA,NVIDIA,해외주식,USD,12.0,
+005935.KS,삼성전자우,국내주식,KRW,11.0,
+396500.KS,TIGER 반도체TOP10,ETF,KRW,9.5,
+157500.KS,TIGER 증권,ETF,KRW,9.5,
+SOXX,미국 반도체 (SOXX),ETF,USD,6.0,
+AVGO,Broadcom,해외주식,USD,6.0,
+META,Meta Platforms,해외주식,USD,4.5,

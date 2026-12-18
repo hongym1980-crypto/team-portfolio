@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T08:17:09+09:00",
+ "generated_at": "2026-12-18T11:54:44+09:00",
  "team_name": "팀 포트폴리오",
  "settings": {
   "team_name": "팀 포트폴리오",
@@ -557,7 +557,7 @@
   }
  },
  "current": {
-  "meeting": "2026-12-04",
+  "meeting": "2026-12-18",
   "cash": 0.0,
   "source": "proposals",
   "holdings": [
@@ -568,7 +568,7 @@
     "asset_class": "해외주식",
     "sector": "인터넷·플랫폼",
     "region": "해외",
-    "weight": 15.5,
+    "weight": 16.0,
     "avg_weight": 14.0,
     "model_weight": 3.0,
     "votes": 3,
@@ -597,9 +597,39 @@
     "last_price": 279.92,
     "ret_local": 0.02497253753203954,
     "ret_krw": 0.022507358640308173,
-    "period_ret": -0.030166473371578184,
-    "contribution": -0.004675803372594618,
-    "drift_weight": 15.36
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 16.0
+   },
+   {
+    "symbol": "005935.KS",
+    "name": "삼성전자우",
+    "currency": "KRW",
+    "asset_class": "국내주식",
+    "sector": "반도체",
+    "region": "국내",
+    "weight": 15.0,
+    "avg_weight": 10.0,
+    "model_weight": 0.0,
+    "votes": 1,
+    "member_weights": {
+     "hong": 50.0
+    },
+    "opinions": [
+     {
+      "member": "hong",
+      "text": "가격이 싸고, 2027 주주환원 기대 (12/18 사이버보안 ETF 매도 자금 20%로 추가 매수)"
+     }
+    ],
+    "entry_meeting": "2026-12-04",
+    "entry_base": "2026-12-03",
+    "entry_price": 164900.0,
+    "last_price": 152500.0,
+    "ret_local": -0.07519708914493628,
+    "ret_krw": -0.07519708914493628,
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 15.0
    },
    {
     "symbol": "QQQ",
@@ -608,7 +638,7 @@
     "asset_class": "ETF",
     "sector": "지수·빅테크",
     "region": "해외",
-    "weight": 13.0,
+    "weight": 14.0,
     "avg_weight": 8.0,
     "model_weight": 0.0,
     "votes": 2,
@@ -632,44 +662,9 @@
     "last_price": 667.39,
     "ret_local": -0.007096524636991175,
     "ret_krw": 0.0035097859675294885,
-    "period_ret": 0.0035097859675294885,
-    "contribution": 0.0004562721757788335,
-    "drift_weight": 13.33
-   },
-   {
-    "symbol": "CIBR",
-    "name": "사이버보안 (CIBR)",
-    "currency": "USD",
-    "asset_class": "ETF",
-    "sector": "사이버보안",
-    "region": "해외",
-    "weight": 13.0,
-    "avg_weight": 8.0,
-    "model_weight": 0.0,
-    "votes": 2,
-    "member_weights": {
-     "chae": 20.0,
-     "hong": 20.0
-    },
-    "opinions": [
-     {
-      "member": "chae",
-      "text": "AI 성장에 따른 지속적 보안 이슈"
-     },
-     {
-      "member": "hong",
-      "text": "AI 발전 속도에 따른 보안 이슈 지속"
-     }
-    ],
-    "entry_meeting": "2026-12-04",
-    "entry_base": "2026-12-03",
-    "entry_price": 110.74,
-    "last_price": 111.6,
-    "ret_local": 0.007765938233700531,
-    "ret_krw": 0.01853101139819424,
-    "period_ret": 0.01853101139819424,
-    "contribution": 0.0024090314817652517,
-    "drift_weight": 13.53
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 14.0
    },
    {
     "symbol": "NVDA",
@@ -678,7 +673,7 @@
     "asset_class": "해외주식",
     "sector": "반도체",
     "region": "해외",
-    "weight": 12.0,
+    "weight": 13.0,
     "avg_weight": 8.0,
     "model_weight": 3.0,
     "votes": 2,
@@ -702,39 +697,39 @@
     "last_price": 137.77,
     "ret_local": -0.07722705961152043,
     "ret_krw": -0.07944643651305583,
-    "period_ret": -0.07523626757496815,
-    "contribution": -0.009028352108996178,
-    "drift_weight": 11.34
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 13.0
    },
    {
-    "symbol": "005935.KS",
-    "name": "삼성전자우",
-    "currency": "KRW",
-    "asset_class": "국내주식",
-    "sector": "반도체",
-    "region": "국내",
-    "weight": 11.0,
-    "avg_weight": 6.0,
+    "symbol": "CIBR",
+    "name": "사이버보안 (CIBR)",
+    "currency": "USD",
+    "asset_class": "ETF",
+    "sector": "사이버보안",
+    "region": "해외",
+    "weight": 9.5,
+    "avg_weight": 4.0,
     "model_weight": 0.0,
     "votes": 1,
     "member_weights": {
-     "hong": 30.0
+     "chae": 20.0
     },
     "opinions": [
      {
-      "member": "hong",
-      "text": "가격이 싸고, 2027 주주환원 기대"
+      "member": "chae",
+      "text": "AI 성장에 따른 지속적 보안 이슈"
      }
     ],
     "entry_meeting": "2026-12-04",
     "entry_base": "2026-12-03",
-    "entry_price": 164900.0,
-    "last_price": 152500.0,
-    "ret_local": -0.07519708914493628,
-    "ret_krw": -0.07519708914493628,
-    "period_ret": -0.07519708914493628,
-    "contribution": -0.008271679805942992,
-    "drift_weight": 10.39
+    "entry_price": 110.74,
+    "last_price": 111.6,
+    "ret_local": 0.007765938233700531,
+    "ret_krw": 0.01853101139819424,
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 9.5
    },
    {
     "symbol": "396500.KS",
@@ -743,7 +738,7 @@
     "asset_class": "ETF",
     "sector": "반도체",
     "region": "국내",
-    "weight": 9.5,
+    "weight": 7.5,
     "avg_weight": 5.0,
     "model_weight": 0.0,
     "votes": 1,
@@ -762,9 +757,9 @@
     "last_price": 25870.0,
     "ret_local": -0.09860627177700343,
     "ret_krw": -0.09860627177700343,
-    "period_ret": -0.09860627177700343,
-    "contribution": -0.009367595818815326,
-    "drift_weight": 8.75
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 7.5
    },
    {
     "symbol": "157500.KS",
@@ -773,7 +768,7 @@
     "asset_class": "ETF",
     "sector": "금융",
     "region": "국내",
-    "weight": 9.5,
+    "weight": 7.5,
     "avg_weight": 5.0,
     "model_weight": 0.0,
     "votes": 1,
@@ -792,9 +787,9 @@
     "last_price": 9875.0,
     "ret_local": -0.0890221402214022,
     "ret_krw": -0.0890221402214022,
-    "period_ret": -0.0890221402214022,
-    "contribution": -0.00845710332103321,
-    "drift_weight": 8.84
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 7.5
    },
    {
     "symbol": "SOXX",
@@ -803,7 +798,7 @@
     "asset_class": "ETF",
     "sector": "반도체",
     "region": "해외",
-    "weight": 6.0,
+    "weight": 6.5,
     "avg_weight": 4.0,
     "model_weight": 0.0,
     "votes": 1,
@@ -822,9 +817,9 @@
     "last_price": 148.78,
     "ret_local": 0.010047522063815206,
     "ret_krw": 0.020836967372603654,
-    "period_ret": 0.020836967372603654,
-    "contribution": 0.0012502180423562192,
-    "drift_weight": 6.26
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 6.5
    },
    {
     "symbol": "AVGO",
@@ -833,7 +828,7 @@
     "asset_class": "해외주식",
     "sector": "반도체",
     "region": "해외",
-    "weight": 6.0,
+    "weight": 6.5,
     "avg_weight": 4.0,
     "model_weight": 0.0,
     "votes": 1,
@@ -852,9 +847,9 @@
     "last_price": 389.05,
     "ret_local": 0.13069634968611954,
     "ret_krw": 0.14277457982806152,
-    "period_ret": 0.14277457982806152,
-    "contribution": 0.008566474789683691,
-    "drift_weight": 7.0
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 6.5
    },
    {
     "symbol": "META",
@@ -882,9 +877,9 @@
     "last_price": 703.8,
     "ret_local": 0.12157575178084801,
     "ret_krw": 0.13355655463334792,
-    "period_ret": 0.13355655463334792,
-    "contribution": 0.006010044958500656,
-    "drift_weight": 5.21
+    "period_ret": 0.0,
+    "contribution": 0.0,
+    "drift_weight": 4.5
    }
   ]
  },
@@ -1543,6 +1538,256 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "2026-12-18 포트폴리오 회의",
+   "note": "",
+   "overrides": {},
+   "source": "proposals",
+   "submitted": [
+    "hong"
+   ],
+   "carried": [
+    "chae",
+    "choi",
+    "choijh",
+    "yoo"
+   ],
+   "base": "2026-12-17",
+   "end": "2026-12-17",
+   "turnover": 7.83,
+   "changes": {
+    "added": [],
+    "removed": [],
+    "increased": [
+     {
+      "symbol": "005935.KS",
+      "from": 11.0,
+      "to": 15.0,
+      "delta": 4.0,
+      "name": "삼성전자우"
+     },
+     {
+      "symbol": "NVDA",
+      "from": 12.0,
+      "to": 13.0,
+      "delta": 1.0,
+      "name": "NVIDIA"
+     },
+     {
+      "symbol": "QQQ",
+      "from": 13.0,
+      "to": 14.0,
+      "delta": 1.0,
+      "name": "나스닥100 (QQQ)"
+     },
+     {
+      "symbol": "AVGO",
+      "from": 6.0,
+      "to": 6.5,
+      "delta": 0.5,
+      "name": "Broadcom"
+     },
+     {
+      "symbol": "GOOGL",
+      "from": 15.5,
+      "to": 16.0,
+      "delta": 0.5,
+      "name": "Alphabet"
+     },
+     {
+      "symbol": "SOXX",
+      "from": 6.0,
+      "to": 6.5,
+      "delta": 0.5,
+      "name": "미국 반도체 (SOXX)"
+     }
+    ],
+    "decreased": [
+     {
+      "symbol": "CIBR",
+      "from": 13.0,
+      "to": 9.5,
+      "delta": -3.5,
+      "name": "사이버보안 (CIBR)"
+     },
+     {
+      "symbol": "157500.KS",
+      "from": 9.5,
+      "to": 7.5,
+      "delta": -2.0,
+      "name": "TIGER 증권"
+     },
+     {
+      "symbol": "396500.KS",
+      "from": 9.5,
+      "to": 7.5,
+      "delta": -2.0,
+      "name": "TIGER 반도체TOP10"
+     }
+    ]
+   },
+   "dropped": [],
+   "cut": [
+    {
+     "symbol": "SPCX",
+     "weight": 6.0,
+     "sector": "우주·방산",
+     "region": "해외",
+     "to": [
+      "해외 전체"
+     ],
+     "name": "SpaceX",
+     "votes": 2
+    },
+    {
+     "symbol": "381170.KS",
+     "weight": 4.0,
+     "sector": "지수·빅테크",
+     "region": "해외",
+     "to": [
+      "나스닥100 (QQQ)"
+     ],
+     "name": "TIGER 미국테크TOP10 INDXX",
+     "votes": 1
+    },
+    {
+     "symbol": "BUG",
+     "weight": 4.0,
+     "sector": "사이버보안",
+     "region": "해외",
+     "to": [
+      "사이버보안 (CIBR)"
+     ],
+     "name": "사이버보안 (BUG)",
+     "votes": 1
+    },
+    {
+     "symbol": "MU",
+     "weight": 4.0,
+     "sector": "반도체",
+     "region": "해외",
+     "to": [
+      "NVIDIA",
+      "미국 반도체 (SOXX)",
+      "Broadcom"
+     ],
+     "name": "Micron",
+     "votes": 1
+    },
+    {
+     "symbol": "PLTR",
+     "weight": 4.0,
+     "sector": "AI 소프트웨어",
+     "region": "해외",
+     "to": [
+      "해외 전체"
+     ],
+     "name": "Palantir",
+     "votes": 1
+    },
+    {
+     "symbol": "TSLA",
+     "weight": 4.0,
+     "sector": "모빌리티",
+     "region": "해외",
+     "to": [
+      "해외 전체"
+     ],
+     "name": "Tesla",
+     "votes": 1
+    },
+    {
+     "symbol": "ANT",
+     "weight": 2.0,
+     "sector": "AI 소프트웨어",
+     "region": "해외",
+     "to": [
+      "해외 전체"
+     ],
+     "name": "Anthropic",
+     "votes": 1
+    },
+    {
+     "symbol": "SNDK",
+     "weight": 2.0,
+     "sector": "반도체",
+     "region": "해외",
+     "to": [
+      "NVIDIA",
+      "미국 반도체 (SOXX)",
+      "Broadcom"
+     ],
+     "name": "Sandisk",
+     "votes": 1
+    }
+   ],
+   "average": {
+    "weights": {
+     "GOOGL": 14.0,
+     "005935.KS": 10.0,
+     "NVDA": 8.0,
+     "QQQ": 8.0,
+     "SPCX": 6.0,
+     "157500.KS": 5.0,
+     "396500.KS": 5.0,
+     "381170.KS": 4.0,
+     "AVGO": 4.0,
+     "BUG": 4.0,
+     "CIBR": 4.0,
+     "META": 4.0,
+     "MU": 4.0,
+     "PLTR": 4.0,
+     "SOXX": 4.0,
+     "TSLA": 4.0,
+     "ANT": 2.0,
+     "SNDK": 2.0
+    },
+    "cash": 4.0
+   },
+   "min_votes": 1,
+   "weights": {
+    "GOOGL": 16.0,
+    "005935.KS": 15.0,
+    "QQQ": 14.0,
+    "NVDA": 13.0,
+    "CIBR": 9.5,
+    "396500.KS": 7.5,
+    "157500.KS": 7.5,
+    "SOXX": 6.5,
+    "AVGO": 6.5,
+    "META": 4.5
+   },
+   "cash": 0.0,
+   "proposals": {
+    "hong": [
+     {
+      "symbol": "005935.KS",
+      "name": "삼성전자우",
+      "weight": 50.0,
+      "opinion": "가격이 싸고, 2027 주주환원 기대 (12/18 사이버보안 ETF 매도 자금 20%로 추가 매수)"
+     },
+     {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "weight": 20.0,
+      "opinion": "최근 리스크 과함, 단기 반등 가능성"
+     },
+     {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "weight": 20.0,
+      "opinion": "스페이스 합병 관련 단기 가격 반등 가능성"
+     },
+     {
+      "symbol": "SPCX",
+      "name": "SpaceX",
+      "weight": 10.0,
+      "opinion": "12/18 남아 있던 현금 10%로 신규 편입"
+     }
+    ]
+   }
   }
  ],
  "upcoming": [],
@@ -1578,6 +1823,22 @@
    },
    "kospi": -0.08672647720987692,
    "spx": -0.017891625645192644
+  },
+  {
+   "meeting": "2026-12-18",
+   "from": "2026-12-17",
+   "to": "2026-12-17",
+   "team": 0.0,
+   "model": 0.0,
+   "members": {
+    "choi": 0.0,
+    "hong": 0.0,
+    "yoo": 0.0,
+    "chae": 0.0,
+    "choijh": 0.0
+   },
+   "kospi": 0.0,
+   "spx": 0.0
   }
  ],
  "model": {
@@ -1612,9 +1873,9 @@
  },
  "allocation": {
   "team": {
-   "해외주식": 38.0,
-   "ETF": 51.0,
-   "국내주식": 11.0
+   "해외주식": 40.0,
+   "국내주식": 15.0,
+   "ETF": 45.0
   },
   "model": {
    "현금성 자산": 15.0,
@@ -1626,16 +1887,16 @@
  "breakdown": {
   "team": {
    "asset_class": {
-    "해외주식": 38.0,
-    "ETF": 51.0,
-    "국내주식": 11.0
+    "해외주식": 40.0,
+    "국내주식": 15.0,
+    "ETF": 45.0
    },
    "sector": {
-    "인터넷·플랫폼": 20.0,
-    "지수·빅테크": 13.0,
-    "사이버보안": 13.0,
-    "반도체": 44.5,
-    "금융": 9.5
+    "인터넷·플랫폼": 20.5,
+    "반도체": 48.5,
+    "지수·빅테크": 14.0,
+    "사이버보안": 9.5,
+    "금융": 7.5
    },
    "region": {
     "해외": 70.0,
@@ -1684,10 +1945,10 @@
      "region": "해외",
      "asset_class": "ETF",
      "in_team": true,
-     "base_price": 672.16,
+     "base_price": 667.39,
      "last_price": 667.39,
-     "period_ret": 0.0035097859675294885,
-     "contribution": 0.0007019571935058977,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.07312986599839144,
       "1개월": 0.018987204526776047,
@@ -1705,10 +1966,10 @@
      "region": "해외",
      "asset_class": "ETF",
      "in_team": true,
-     "base_price": 147.3,
+     "base_price": 148.78,
      "last_price": 148.78,
-     "period_ret": 0.020836967372603654,
-     "contribution": 0.004167393474520731,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.17552758273017965,
       "1개월": 0.054950915049016835,
@@ -1726,10 +1987,10 @@
      "region": "해외",
      "asset_class": "해외주식",
      "in_team": true,
-     "base_price": 344.08,
+     "base_price": 389.05,
      "last_price": 389.05,
-     "period_ret": 0.14277457982806152,
-     "contribution": 0.028554915965612306,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.22648450127309228,
       "1개월": 0.1423755782803282,
@@ -1747,10 +2008,10 @@
      "region": "해외",
      "asset_class": "해외주식",
      "in_team": true,
-     "base_price": 291.71,
+     "base_price": 279.92,
      "last_price": 279.92,
-     "period_ret": -0.030166473371578184,
-     "contribution": -0.006033294674315637,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.04688441470468807,
       "1개월": 0.002044828643369856,
@@ -1768,10 +2029,10 @@
      "region": "해외",
      "asset_class": "해외주식",
      "in_team": true,
-     "base_price": 150.57,
+     "base_price": 137.77,
      "last_price": 137.77,
-     "period_ret": -0.07523626757496815,
-     "contribution": -0.015047253514993631,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.11601630193226509,
       "1개월": -0.11109090947601019,
@@ -1780,10 +2041,10 @@
      }
     }
    ],
-   "base": "2026-12-03",
+   "base": "2026-12-17",
    "since": "2026-12-03",
    "cum_ret": 0.012343719999999836,
-   "period_ret": 0.012343719999999836,
+   "period_ret": 0.0,
    "lookback": {
     "1주": {
      "ret": 0.12760853332772332,
@@ -1818,23 +2079,23 @@
    }
   },
   "hong": {
-   "submitted": "2026-12-04",
-   "cash": 10.0,
+   "submitted": "2026-12-18",
+   "cash": 0.0,
    "picks": [
     {
      "symbol": "005935.KS",
      "name": "삼성전자우",
-     "weight": 30.0,
+     "weight": 50.0,
      "currency": "KRW",
-     "opinion": "가격이 싸고, 2027 주주환원 기대",
+     "opinion": "가격이 싸고, 2027 주주환원 기대 (12/18 사이버보안 ETF 매도 자금 20%로 추가 매수)",
      "sector": "반도체",
      "region": "국내",
      "asset_class": "국내주식",
      "in_team": true,
-     "base_price": 164900.0,
+     "base_price": 152500.0,
      "last_price": 152500.0,
-     "period_ret": -0.07519708914493628,
-     "contribution": -0.022559126743480883,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": -0.03906742281033393,
       "1개월": 0.00328947368421062,
@@ -1852,10 +2113,10 @@
      "region": "해외",
      "asset_class": "해외주식",
      "in_team": true,
-     "base_price": 150.57,
+     "base_price": 137.77,
      "last_price": 137.77,
-     "period_ret": -0.07523626757496815,
-     "contribution": -0.015047253514993631,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.11601630193226509,
       "1개월": -0.11109090947601019,
@@ -1873,10 +2134,10 @@
      "region": "해외",
      "asset_class": "해외주식",
      "in_team": false,
-     "base_price": 424.76,
+     "base_price": 376.03,
      "last_price": 376.03,
-     "period_ret": -0.10526698307205973,
-     "contribution": -0.021053396614411947,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.09953052796152884,
       "1개월": -0.007719282525367799,
@@ -1885,66 +2146,62 @@
      }
     },
     {
-     "symbol": "CIBR",
-     "name": "사이버보안 (CIBR)",
-     "weight": 20.0,
+     "symbol": "SPCX",
+     "name": "SpaceX",
+     "weight": 10.0,
      "currency": "USD",
-     "opinion": "AI 발전 속도에 따른 보안 이슈 지속",
-     "sector": "사이버보안",
+     "opinion": "12/18 남아 있던 현금 10%로 신규 편입",
+     "sector": "우주·방산",
      "region": "해외",
-     "asset_class": "ETF",
-     "in_team": true,
-     "base_price": 110.74,
-     "last_price": 111.6,
-     "period_ret": 0.01853101139819424,
-     "contribution": 0.0037062022796388486,
+     "asset_class": "해외주식",
+     "in_team": false,
+     "base_price": 152.41,
+     "last_price": 152.41,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
-      "1주": 0.06881012700974165,
-      "1개월": 0.22032119306141085,
-      "3개월": 0.06838270272105751,
-      "6개월": 0.15939931386009998
+      "1주": 0.11355996326093365,
+      "1개월": 0.07885968689554002,
+      "3개월": -0.04186388280618203,
+      "6개월": -0.27644287811562396
      }
     }
    ],
-   "base": "2026-12-03",
+   "base": "2026-12-17",
    "since": "2026-12-03",
    "cum_ret": -0.05495357000000001,
-   "period_ret": -0.05495357000000001,
+   "period_ret": 0.0,
    "lookback": {
     "1주": {
-     "ret": 0.04515116453760694,
+     "ret": 0.03493165089968519,
      "missing": []
     },
     "1개월": {
-     "ret": 0.02128904231726976,
+     "ret": -0.014231332868616288,
      "missing": []
     },
     "3개월": {
-     "ret": -0.1275164015880754,
+     "ret": -0.1875935052706392,
      "missing": []
     },
     "6개월": {
-     "ret": -0.18811346947782015,
+     "ret": -0.3141584078075732,
      "missing": []
     }
    },
    "breakdown": {
     "asset_class": {
-     "국내주식": 30.0,
-     "해외주식": 40.0,
-     "ETF": 20.0,
-     "현금": 10.0
+     "국내주식": 50.0,
+     "해외주식": 50.0
     },
     "sector": {
-     "반도체": 50.0,
+     "반도체": 70.0,
      "모빌리티": 20.0,
-     "사이버보안": 20.0,
-     "현금": 10.0
+     "우주·방산": 10.0
     },
     "region": {
-     "국내": 30.0,
-     "해외": 60.0,
-     "현금": 10.0
+     "국내": 50.0,
+     "해외": 50.0
     }
    }
   },
@@ -1962,10 +2219,10 @@
      "region": "해외",
      "asset_class": "ETF",
      "in_team": true,
-     "base_price": 672.16,
+     "base_price": 667.39,
      "last_price": 667.39,
-     "period_ret": 0.0035097859675294885,
-     "contribution": 0.0007019571935058977,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.07312986599839144,
       "1개월": 0.018987204526776047,
@@ -1983,10 +2240,10 @@
      "region": "해외",
      "asset_class": "ETF",
      "in_team": false,
-     "base_price": 56.73,
+     "base_price": 56.64,
      "last_price": 56.64,
-     "period_ret": 0.009078707544232456,
-     "contribution": 0.0018157415088464913,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.06830337084393756,
       "1개월": 0.3141936417774138,
@@ -2004,10 +2261,10 @@
      "region": "해외",
      "asset_class": "해외주식",
      "in_team": true,
-     "base_price": 291.71,
+     "base_price": 279.92,
      "last_price": 279.92,
-     "period_ret": -0.030166473371578184,
-     "contribution": -0.006033294674315637,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.04688441470468807,
       "1개월": 0.002044828643369856,
@@ -2025,10 +2282,10 @@
      "region": "해외",
      "asset_class": "ETF",
      "in_team": false,
-     "base_price": 27250.0,
+     "base_price": 26110.0,
      "last_price": 26110.0,
-     "period_ret": -0.04183486238532108,
-     "contribution": -0.008366972477064217,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.009862695803519728,
       "1개월": -0.05960741941292991,
@@ -2037,10 +2294,10 @@
      }
     }
    ],
-   "base": "2026-12-03",
+   "base": "2026-12-17",
    "since": "2026-12-03",
    "cum_ret": -0.011882569999999926,
-   "period_ret": -0.011882569999999926,
+   "period_ret": 0.0,
    "lookback": {
     "1주": {
      "ret": 0.039636069470107366,
@@ -2091,10 +2348,10 @@
      "region": "해외",
      "asset_class": "해외주식",
      "in_team": true,
-     "base_price": 627.51,
+     "base_price": 703.8,
      "last_price": 703.8,
-     "period_ret": 0.13355655463334792,
-     "contribution": 0.026711310926669587,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.10250071595214094,
       "1개월": 0.14069932474362967,
@@ -2112,10 +2369,10 @@
      "region": "해외",
      "asset_class": "해외주식",
      "in_team": false,
-     "base_price": 761.1,
+     "base_price": 859.81,
      "last_price": 859.81,
-     "period_ret": 0.1417613856185862,
-     "contribution": 0.02835227712371724,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.2322153858118403,
       "1개월": 0.21056396298904656,
@@ -2133,10 +2390,10 @@
      "region": "해외",
      "asset_class": "해외주식",
      "in_team": false,
-     "base_price": 181.77,
+     "base_price": 194.8,
      "last_price": 194.8,
-     "period_ret": 0.08313184956626096,
-     "contribution": 0.016626369913252195,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.09552978184466387,
       "1개월": 0.2480428381402624,
@@ -2154,10 +2411,10 @@
      "region": "해외",
      "asset_class": "ETF",
      "in_team": true,
-     "base_price": 110.74,
+     "base_price": 111.6,
      "last_price": 111.6,
-     "period_ret": 0.01853101139819424,
-     "contribution": 0.0037062022796388486,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.06881012700974165,
       "1개월": 0.22032119306141085,
@@ -2175,10 +2432,10 @@
      "region": "해외",
      "asset_class": "해외주식",
      "in_team": false,
-     "base_price": 138.74,
+     "base_price": 152.41,
      "last_price": 152.41,
-     "period_ret": 0.11026424518456635,
-     "contribution": 0.02205284903691327,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.11355996326093365,
       "1개월": 0.07885968689554002,
@@ -2187,10 +2444,10 @@
      }
     }
    ],
-   "base": "2026-12-03",
+   "base": "2026-12-17",
    "since": "2026-12-03",
    "cum_ret": 0.09744901000000006,
-   "period_ret": 0.09744901000000006,
+   "period_ret": 0.0,
    "lookback": {
     "1주": {
      "ret": 0.1225231947758641,
@@ -2240,10 +2497,10 @@
      "region": "해외",
      "asset_class": "해외주식",
      "in_team": true,
-     "base_price": 291.71,
+     "base_price": 279.92,
      "last_price": 279.92,
-     "period_ret": -0.030166473371578184,
-     "contribution": -0.009049942011473454,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.04688441470468807,
       "1개월": 0.002044828643369856,
@@ -2261,10 +2518,10 @@
      "region": "국내",
      "asset_class": "ETF",
      "in_team": true,
-     "base_price": 28700.0,
+     "base_price": 25870.0,
      "last_price": 25870.0,
-     "period_ret": -0.09860627177700343,
-     "contribution": -0.024651567944250857,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": -0.02414183327046393,
       "1개월": 0.04715644606354985,
@@ -2282,10 +2539,10 @@
      "region": "국내",
      "asset_class": "ETF",
      "in_team": true,
-     "base_price": 10840.0,
+     "base_price": 9875.0,
      "last_price": 9875.0,
-     "period_ret": -0.0890221402214022,
-     "contribution": -0.02225553505535055,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": -0.06927426955702165,
       "1개월": 0.13050944476244997,
@@ -2303,10 +2560,10 @@
      "region": "해외",
      "asset_class": "해외주식",
      "in_team": false,
-     "base_price": 121.04,
+     "base_price": 137.5,
      "last_price": 137.5,
-     "period_ret": 0.14812286037491762,
-     "contribution": 0.014812286037491762,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.2036448014472938,
       "1개월": null,
@@ -2324,10 +2581,10 @@
      "region": "해외",
      "asset_class": "해외주식",
      "in_team": false,
-     "base_price": 101.12,
+     "base_price": 96.55,
      "last_price": 96.55,
-     "period_ret": -0.03499447835444758,
-     "contribution": -0.003499447835444758,
+     "period_ret": 0.0,
+     "contribution": 0.0,
      "lookback": {
       "1주": 0.14959177026297743,
       "1개월": -0.028205275362548576,
@@ -2336,10 +2593,10 @@
      }
     }
    ],
-   "base": "2026-12-03",
+   "base": "2026-12-17",
    "since": "2026-12-03",
    "cum_ret": -0.04464420999999996,
-   "period_ret": -0.04464420999999996,
+   "period_ret": 0.0,
    "lookback": {
     "1주": {
      "ret": 0.02603495587556215,
@@ -2385,19 +2642,19 @@
  "lookback": {
   "team": {
    "1주": {
-    "ret": 0.05520255058245056,
+    "ret": 0.05723576545409232,
     "missing": []
    },
    "1개월": {
-    "ret": 0.053507291936022584,
+    "ret": 0.042450130870092875,
     "missing": []
    },
    "3개월": {
-    "ret": -0.15275587824569456,
+    "ret": -0.16103505159784223,
     "missing": []
    },
    "6개월": {
-    "ret": -0.2641858262300539,
+    "ret": -0.27522619100898477,
     "missing": []
    }
   },

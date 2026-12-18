@@ -226,15 +226,15 @@ def _largest_remainder(shares, total, step):
     return {k: round(v * step, 6) for k, v in out.items()}
 
 
-def _pick_by_sector(cands, meta, seats):
+def _pick_by_sector(cands, meta, seats, held=frozenset()):
     """동트(D'Hondt) 방식: 산업별 합산 비중에 비례해 자리를 나누고, 산업 안에서는 비중 큰 종목부터."""
     support, members = {}, {}
     for s, w in cands.items():
         sec = meta[s]["sector"]
         support[sec] = support.get(sec, 0.0) + w
         members.setdefault(sec, []).append(s)
-    for sec in members:  # 비중 → ETF 우선(빠진 종목을 함께 담음) → 심볼
-        members[sec].sort(key=lambda s: (-round(cands[s], 6), not meta[s].get("etf"), s))
+    for sec in members:  # 비중 → 지금 보유 중(불필요한 교체 방지) → ETF 우선(빠진 종목을 함께 담음) → 심볼
+        members[sec].sort(key=lambda s: (-round(cands[s], 6), s not in held, not meta[s].get("etf"), s))
     given = {sec: 0 for sec in support}
     for _ in range(min(seats, len(cands))):
         open_ = [sec for sec in support if given[sec] < len(members[sec])]
@@ -243,12 +243,13 @@ def _pick_by_sector(cands, meta, seats):
     return [s for sec in support for s in members[sec][: given[sec]]]
 
 
-def condense(weights, meta, max_holdings, region_targets=None, step=0.5):
+def condense(weights, meta, max_holdings, region_targets=None, step=0.5, held=None):
     """
     팀 평균 비중을 max_holdings 종목으로 압축.
       - region_targets {"해외": 70, "국내": 30}: 지역별 자리 수·비중을 이 비율로 (합이 100이면 현금 0)
       - 지역 안에서 자리는 산업별 합산 비중에 비례(동트), 산업 안에서는 비중 큰 종목부터
       - 빠진 종목 비중은 같은 지역·같은 산업의 남은 종목으로, 그 산업이 통째로 빠지면 지역 전체로 비례 배분
+      - 같은 산업 안에서 비중이 같으면 held(직전 팀 보유 종목)를 남겨 불필요한 교체를 막는다
     meta: {sym: {"sector", "region", "etf"}}
     반환: {"weights", "cash", "dropped": [{symbol, weight, sector, region, to}], "regions": {...}}
     """
@@ -274,7 +275,7 @@ def condense(weights, meta, max_holdings, region_targets=None, step=0.5):
     out, dropped = {}, []
     for r, target in live.items():
         pool = cands[r]
-        keep = _pick_by_sector(pool, meta, seats[r])
+        keep = _pick_by_sector(pool, meta, seats[r], frozenset(held or ()))
         pre = {s: pool[s] for s in keep}
         orphan = 0.0
         for s in pool:

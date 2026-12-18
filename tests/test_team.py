@@ -340,3 +340,10 @@ def test_hold_return_counts_unlisted_as_cash():
     assert out["missing"] == ["NEW"]
     assert abs(out["by"]["AAA"] - 0.10) < 1e-9
 
+
+
+def test_condense_tie_keeps_currently_held_stock():
+    # S·A 동률일 때 보통은 ETF(S)를 남기지만, A 를 이미 보유 중이면 교체하지 않고 A 를 남긴다
+    w = {"N": 30, "S": 10, "A": 10, "G": 20, "T": 10, "K1": 12, "K2": 8}
+    out = E.condense(w, META, 4, {"해외": 70, "국내": 30}, step=0.5, held={"A"})
+    assert set(out["weights"]) == {"N", "A", "G", "K1"}
